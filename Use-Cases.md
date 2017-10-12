@@ -149,20 +149,17 @@ Post Condition  | On success, the habit is now deleted from the entries of habit
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1| Participant selects a habit from the many habits in the list 
+2| System then prompts to Edit Window
+3| Which will then have a delete option if selected
+4| System will now delete that entry from the list of habits
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+1| [think of one alex]
+
 
 <br>
 
