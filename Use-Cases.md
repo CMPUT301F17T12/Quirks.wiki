@@ -192,20 +192,17 @@ Post Condition  | System will then display a list of habits and the progress on 
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1| In the list of habits of said Participant 
+2| The participant can select the filter in the list to only display today
+3| System then filters out today's habits 
+4| System then displays only todays habits
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+1| [ think of one] 
+
 
 <br>
 
@@ -237,11 +234,9 @@ Post Condition  | On success the system will then prompt to a new window display
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1| Participants can select instead of seeing today's habits they can choose to view all of their habits
+2| System then displays all habits with a visual and statisical status showing the progress
+
 
 <br>
 
