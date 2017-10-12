@@ -13,7 +13,7 @@ Deliverables will include:
 ### User Stories to be implemented:
 
 | Use Case Number  | Use Case  | User Story  |  Description |
-|:-:|---|---|---|
+|---|---|---|---|
 | 1  | Create_New_Habit | US 01.01.01 |   |
 |   |   |  US 01.02.01 |   |
 |   |   | US 01.06.01 |   |
