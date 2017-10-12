@@ -325,3 +325,404 @@ Notes|
 Open Issues |
 
 <br>
+
+Use Case Name | ViewHabitEvent 
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant wants to view a certain habit event on their newsfeed 
+Trigger	 |Participant selects a habit event on their news feed which prompts a view of its details and what habit was accomplished 
+Precondition|Participant knowns which habit event they would like to select in which the system grabs that entry of habit events 
+Post Condition  | System takes the entry of the habit event and on success habit event information is displayed
+
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | EditHabitEvent  
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant selects a given habit event and edits the details of it
+Trigger	 |Participant selects which habit event they would like to edit 
+Precondition|Participant knows what habit to select and what details they would like to change  
+Post Condition  |System will either replace the old entry if some new details were added if not then don’t do anything 
+
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | DeleteHabitEvent  
+------------ | -------------
+Participating Actors | Participant
+Goal | 
+Trigger	 |
+Precondition|  
+Post Condition  |
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | IsImageUnderBytes  
+------------ | -------------
+Participating Actors | System Admin
+Goal | Check if any image that was added to the habit event is under 65536 byte
+Trigger	 | When an optional photo is posted with the habit event the system will proceed to check the size 
+Precondition|  System knows which habit event has photos and will select those from the entry to check 
+Post Condition  |If the photo is under 65536 byte then the habit event can be posted otherwise it will not be posted and prompt the user to choose a different picture 
+
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | FilterHabitHistory   
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant wants to filter the habit given type of information be it type of habit or comments that contains a given word
+Trigger	 | In the habit list the participant can select the filter option to only display those habits that follow those conditions  
+Precondition|  Participant knows what type of habit to filter out or what given word they would like to see before hand 
+Post Condition  |On success the system will then go through the habit entry’s given the following condition in which will display those that fit it
+
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | FollowFriend   
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant wants to be able to follow another user on their habits and see its most recent events 
+Trigger	 | Participant selects follow option on their friends list   
+Precondition|  Participant knows what friend they would like to follow  
+Post Condition  |On success the system will then grab the habits of another participant from their list of habit entries and start displaying their friends habits now 
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | PemisionforFriend   
+------------ | -------------
+Participating Actors | Participant
+Goal | Let other participants look at my habit entries and let them see the progress of each habit entry 
+Trigger	 | When another participant wants permission the system will indicate that another participant would like to be able to see our habit entries and progress 
+Precondition|  Participant knows what friend they would like to see and the current participant can decide if they want to give permission or not 
+Post Condition  |On success the user will enable that other user to be able to view all of that participants habit entries and the progress of each habit 
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | addLocationtoHabitEvent   
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant will be asked if they would like to attach their current location to that habit event 
+Trigger	 | When adding a habit event the system will have a option to let the user if they would like to add their current location or not  
+Precondition| System knows the location of the participant, participant can decide if they would like to add their current location or not to that habit event 
+Post Condition |  On success the system will post a map of the pined current location of the participant in which will now be displayed along with the habit event 
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+Use Case Name | filterHabitEventLocation   
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant wants to filter out the habit events that have a map attached along with their habit event in which will display a list of habit events from their own habit events and their friends habit events that have a map attached 
+Trigger	 | Participant will click on a button to let them filter out their habit event to habit events with just maps/locations   
+Precondition| Participant knows that they would like to see habit events of their own or their friends that have a map attached to it
+Post Condition | On success the system will then filter out each habit event that has a map attached to it in which will display it on to the screen of all habit events with a map attached 
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+
+Use Case Name | Highlight_events   
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant can highlight their own events or their friends events that are within a certain radius of their location
+Trigger	 | Participant selects highlight option on their newsfeed
+Precondition| Participant knows which habit they would like to highlight and the range that they would like to keep at 
+Post Condition | System will then highlight all habit events within that range and display on newsfeed
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
