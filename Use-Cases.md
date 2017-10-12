@@ -7,6 +7,7 @@ Precondition| participant knows that type of habits and the title and reason and
 Post Condition  | On success, create a new habit entry in which will be on our list of habits if its reoccurring then the system will display that habit on those reoccurring days 
 
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
