@@ -242,10 +242,7 @@ Basic Flow| user point of view
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+1|[To do ]
 
 <br>
 
@@ -277,11 +274,11 @@ Post Condition  | System will then take the entry of that habit that is successf
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participant can select a habit from their list of entries
+2|After selecting a habit they can post it as a habit event
+3|System grabs that habit and makes it a habit event
+4|System then post that habit onto the newsfeed
+
 
 <br>
 
@@ -289,8 +286,7 @@ Exceptions | What should happen
 ------------ | -------------
 1|
 2|
-3|
-4|
+
 
 <br>
 
