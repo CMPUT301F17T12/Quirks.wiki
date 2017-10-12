@@ -1,3 +1,5 @@
+# Use cases:
+
 ## Use case 1
 ###### US 01.01.01 and US 01.02.01
 
@@ -544,6 +546,10 @@ Open Issues |
 
 <br>
 
+# Habit History
+
+
+
 ##  Use case 13
 ###### US 04.01.01 and US 04.02.01 and US 04.03.01
 
@@ -593,6 +599,7 @@ Open Issues |
 
 <br>
 
+# Habit Following and Sharing
 ##  Use case 14
 ###### US 05.01.01
 ###### As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
@@ -684,6 +691,7 @@ Open Issues |
 
 <br>
 
+# Geolocation and Maps
 ##  Use case 16
 ###### US 06.01.01
 ###### As a participant, I want to optionally attach my current location to a habit event.
