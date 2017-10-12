@@ -16,7 +16,7 @@ _Habit (Quirk)_ - Something that you do often and regularly, sometimes without k
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/habit))</sub></br>
 
 _Item_ - Something that is part of a participant's inventory
-<br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/drop))</sub></br>
+<br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/item))</sub></br>
 
 _Log_ -  A full written record of a Habit/Quirk
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/log))</sub></br>
