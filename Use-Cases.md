@@ -130,6 +130,7 @@ Precondition| Participant knows which habit they would like to delete from the l
 Post Condition  | On success, the habit is now deleted from the entries of habits 
 
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
