@@ -28,9 +28,9 @@ Basic Flow| user point of view
 
 Exceptions | What should happen
 ------------ | -------------
-1 If there is no habit type| System will remind user to decide a type
-2 If there is no title| System will not save unless this is inputted so it will remind the participant to put a title
-3 If there is no date| System will remind user to decide a date 
+If there is no habit type| System will remind user to decide a type
+If there is no title| System will not save unless this is inputted so it will remind the participant to put a title
+If there is no date| System will remind user to decide a date 
 
 
 <br>
