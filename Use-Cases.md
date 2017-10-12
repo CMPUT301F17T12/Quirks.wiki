@@ -9,29 +9,28 @@
 
 Use Case Name | CreateNewHabit
 ------------ | -------------
-Participating Actors | participant
-Goal | participant creates a new type of habit giving it a title, reason and date to start, they can decide how often the habit should reoccur 
-Trigger	 | participant chooses create new Habit option
-Precondition| participant knows that type of habits and the title and reason and the date they can decide if they want it be reoccurring or not 
+Participating Actors | Participant
+Goal | Participant creates a new type of habit giving it a title, reason and date to start, they can decide how often the habit should reoccur 
+Trigger	 | Participant chooses create new Habit option
+Precondition| Participant knows that type of habits and the title and reason and the date they can decide if they want it be reoccurring or not 
 Post Condition  | On success, create a new habit entry in which will be on our list of habits if its reoccurring then the system will display that habit on those reoccurring days 
 
 <br>
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1| System prompts participant to a new window
+2| System will ask participant to input Type,Title,Date,Reason
+3| System will also have option for how often it should re occur
+4| System saves the habit and add it into the  participant habit entries
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
+1. If there is no habit type| System will remind user to decide a type
+2. If there is no title| System will not save unless this is inputed so it will remind the participant to put a title
+3. If there is no date| System will remind user to decide a date 
 4|
 
 <br>
