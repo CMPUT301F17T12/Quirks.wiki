@@ -3,6 +3,9 @@
 _Achievement_ -  Something very good and difficult that you have succeeded in doing
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/achievement))</sub></br>
 
+_Drop_ -  To allow item(s) to fall for Participants
+<br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/drop))</sub></br>
+
 _Event Feed_ -  An activity in the Quirk application that updates (= changes) often to show participants' latest information
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/feed))</sub></br>
 
@@ -11,6 +14,9 @@ _Geolocation_ -  A technology that shows the place where you are when using the 
 
 _Habit (Quirk)_ - Something that you do often and regularly, sometimes without knowing that you are doing it
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/habit))</sub></br>
+
+_Item_ - Something that is part of a participant's inventory
+<br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/drop))</sub></br>
 
 _Log_ -  A full written record of a Quirk
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/log))</sub></br>
@@ -36,11 +42,13 @@ _System_ - A set of programs used together for a particular purpose
 _Title_ -  The name of a Habit/Quirk
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/title))</sub></br>
 
-_Type_ -  a particular group of Habits/Quirks that share similar characteristics and form a smaller division of a larger set
+_Type_ -  A particular group of Habits/Quirks that share similar characteristics and form a smaller division of a larger set
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/type))</sub></br>
 
 
-##External Sources
+
+
+
 
 
 
