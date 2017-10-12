@@ -318,11 +318,11 @@ Post Condition  | On success the habit event will now have the photo attached to
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|When the participant is creating a new habit event
+2|There will be a option to add a photo
+3|Participant can upload a photo if they want 
+4|Once saved the system will attach the photo along with the habit
+5|In which the system will post it on the news feed 
 
 <br>
 
