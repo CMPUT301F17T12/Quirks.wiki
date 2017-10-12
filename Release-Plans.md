@@ -14,21 +14,25 @@ Deliverables will include:
 
 | Use Case Number  | Use Case  | User Story  |  Description |
 |:-:|---|---|---|
-| 1  | Create_New_Habit | US 01.01.01 |   |
-|   |   |  US 01.02.01 |   |
-|   |   | US 01.06.01 |   |
-| 2 | View_Habit | US 01.03.01 |   |
-| 3 | Edit_Habit | US 01.04.01 |   |
-| 4 | Delete_Habit | US 01.05.01 |   |
-| 5 | My_Habits_Today | US 01.07.01 |   |
-| 6 | All_My_Habits | US 1.08.01 |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
+| 1  | Create_New_Habit | 01.01.01 | As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start. |
+|   |   | 01.02.01 | As a participant, I want a habit to have a plan for what days of the week it should regularly occur. |
+|   |   | 01.06.01 | As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters. |
+| 2 | View_Habit | 01.03.01 | As a participant, I want to view a given habit and its details. |
+| 3 | Edit_Habit | 01.04.01 | As a participant, I want to edit the details of a habit of mine. |
+| 4 | Delete_Habit | 01.05.01 | As a participant, I want to delete a habit of mine. |
+| 5 | My_Habits_Today | 01.07.01 | As a participant, I want to see what habits I need to do today. |
+| 6 | All_My_Habits | 01.08.01 | As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan. |
+| 7 | Post_Habit_Event | 02.01.01 | As a participant, I want to add a habit event to my habit history when I have done a habit as planned. |
+|   |   | US 02.02.01  | As a participant, I want a habit event to have an optional comment of no more than 20 characters. |
+| 8 | Add_Photo_Habit_Event  | 02.03.01  | As a participant, I want a habit event to have an optional photograph to record what happened. |
+| 9 | View_Habit_Event  | 02.04.01 | As a participant, I want to view a given habit event and all its available details. |
+| 10 | Edit_Habit_Event | 02.05.01 | As a participant, I want to edit the details of a habit event of mine. |
+| 11 | Delete_Habit_Event  | 02.06.01 | As a participant, I want to delete a habit event of mine. |
+| 12 | Is_Image_Under_Bytes  | 02.07.01 | As a system administrator, I want the storage for each photographic image to be under 65536 bytes. |
+| 13  | Habit_Profile  | 03.01.01 |   |
+| 14 | Filter_Habit_History  | 04.01.01  |   |
+|   |   | 04.02.01 |   |
+|   |   | 04.03.01  |   |
 
 &nbsp;
 ## Second Prototype (Project Part 5)
