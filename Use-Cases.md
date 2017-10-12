@@ -1,3 +1,10 @@
+## Use case 1
+###### US 01.01.01 and US 01.02.01
+
+###### As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
+##### As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
+
+
 Use Case Name | CreateNewHabit
 ------------ | -------------
 Participating Actors | participant
@@ -38,6 +45,58 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 2
+###### US 01.03.01
+###### As a participant, I want to view a given habit and its details.
+
+Use Case Name | View_Habit
+------------ | -------------
+Participating Actors | Participant
+Goal | Participant views the details of their own Habits
+Trigger	 | Participant selects a habit from the list of habit entries
+Precondition| The Participant knows which habit they would like to see the details of 
+Post Condition  | On success, the system displays all the information of that habit that was clicked 
+
+
+
+<br>
+
+Basic Flow| user point of view
+------------ | -------------
+1|
+2|
+3|
+4|
+5|
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+3|
+4|
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Qualities|
+Constraints|
+Includes|
+Extends|
+Related Artifacts|
+Notes|
+Open Issues |
+
+<br>
+
+##  Use case 3
+###### US 01.04.01
+###### As a participant, I want to edit the details of a habit of mine.
+
 
 Use Case Name | Edit_Habit
 ------------ | -------------
@@ -80,46 +139,9 @@ Open Issues |
 
 <br>
 
-Use Case Name | View_Habit
------------- | -------------
-Participating Actors | Participant
-Goal | Participant views the details of their own Habits
-Trigger	 | Participant selects a habit from the list of habit entries
-Precondition| The Participant knows which habit they would like to see the details of 
-Post Condition  | On success, the system displays all the information of that habit that was clicked  
-
-<br>
-
-Basic Flow| user point of view
------------- | -------------
-1|
-2|
-3|
-4|
-5|
-
-<br>
-
-Exceptions | What should happen
------------- | -------------
-1|
-2|
-3|
-4|
-
-<br>
-
-Refined Use Case |Description
------------- | -------------
-Qualities|
-Constraints|
-Includes|
-Extends|
-Related Artifacts|
-Notes|
-Open Issues |
-
-<br>
+##  Use case 4
+###### US 01.05.01
+###### As a participant, I want to delete a habit of mine
 
 Use Case Name | Delete_habit 
 ------------ | -------------
@@ -162,6 +184,11 @@ Open Issues |
 
 <br>
 
+##  Use case 5
+###### US 01.07.01
+###### As a participant, I want to see what habits I need to do today.
+
+
 Use Case Name | MyHabitsToday 
 ------------ | -------------
 Participating Actors | Participant
@@ -202,6 +229,10 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 6
+###### US 01.08.01
+###### As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
 Use Case Name | AllMyHabits 
 ------------ | -------------
@@ -244,6 +275,10 @@ Open Issues |
 
 <br>
 
+##  Use case 7
+###### US 02.01.01
+###### As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
+
 Use Case Name | PostHabitevent 
 ------------ | -------------
 Participating Actors | Participant
@@ -284,6 +319,10 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 8
+###### US 02.03.01
+###### As a participant, I want a habit event to have an optional photograph to record what happened.
 
 Use Case Name | AddPhotoHabitevent 
 ------------ | -------------
@@ -326,6 +365,10 @@ Open Issues |
 
 <br>
 
+##  Use case 9
+###### US 02.04.01
+###### As a participant, I want to view a given habit event and all its available details.
+
 Use Case Name | ViewHabitEvent 
 ------------ | -------------
 Participating Actors | Participant
@@ -366,6 +409,10 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 10
+###### US 02.05.01
+###### As a participant, I want to edit the details of a habit event of mine.
 
 Use Case Name | EditHabitEvent  
 ------------ | -------------
@@ -408,6 +455,10 @@ Open Issues |
 
 <br>
 
+##  Use case 11
+###### US 02.06.01
+###### As a participant, I want to delete a habit event of mine.
+
 Use Case Name | DeleteHabitEvent  
 ------------ | -------------
 Participating Actors | Participant
@@ -447,6 +498,10 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 12
+###### US 02.07.01
+###### As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
 Use Case Name | IsImageUnderBytes  
 ------------ | -------------
@@ -489,6 +544,14 @@ Open Issues |
 
 <br>
 
+##  Use case 13
+###### US 04.01.01 and US 04.02.01 and US 04.03.01
+
+###### As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
+######	As a participant, I want to filter my habit history list to show only a particular type of habit.
+######	As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
+
+
 Use Case Name | FilterHabitHistory   
 ------------ | -------------
 Participating Actors | Participant
@@ -530,6 +593,11 @@ Open Issues |
 
 <br>
 
+##  Use case 14
+###### US 05.01.01
+###### As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
+
+
 Use Case Name | FollowFriend   
 ------------ | -------------
 Participating Actors | Participant
@@ -537,6 +605,7 @@ Goal | Participant wants to be able to follow another user on their habits and s
 Trigger	 | Participant selects follow option on their friends list   
 Precondition|  Participant knows what friend they would like to follow  
 Post Condition  |On success the system will then grab the habits of another participant from their list of habit entries and start displaying their friends habits now 
+
 <br>
 
 Basic Flow| user point of view
@@ -569,6 +638,10 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 15
+###### US 05.02.01
+###### As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
 Use Case Name | PemisionforFriend   
 ------------ | -------------
@@ -577,6 +650,7 @@ Goal | Let other participants look at my habit entries and let them see the prog
 Trigger	 | When another participant wants permission the system will indicate that another participant would like to be able to see our habit entries and progress 
 Precondition|  Participant knows what friend they would like to see and the current participant can decide if they want to give permission or not 
 Post Condition  |On success the user will enable that other user to be able to view all of that participants habit entries and the progress of each habit 
+
 <br>
 
 Basic Flow| user point of view
@@ -609,6 +683,11 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 16
+###### US 06.01.01
+###### As a participant, I want to optionally attach my current location to a habit event.
+
 
 Use Case Name | addLocationtoHabitEvent   
 ------------ | -------------
@@ -617,6 +696,7 @@ Goal | Participant will be asked if they would like to attach their current loca
 Trigger	 | When adding a habit event the system will have a option to let the user if they would like to add their current location or not  
 Precondition| System knows the location of the participant, participant can decide if they would like to add their current location or not to that habit event 
 Post Condition |  On success the system will post a map of the pined current location of the participant in which will now be displayed along with the habit event 
+
 <br>
 
 Basic Flow| user point of view
@@ -649,6 +729,12 @@ Notes|
 Open Issues |
 
 <br>
+
+##  Use case 17
+###### US 06.02.01 and US 06.03.01
+###### As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
+###### As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
+
 
 Use Case Name | filterHabitEventLocation   
 ------------ | -------------
@@ -658,6 +744,8 @@ Trigger	 | Participant will click on a button to let them filter out their habit
 Precondition| Participant knows that they would like to see habit events of their own or their friends that have a map attached to it
 Post Condition | On success the system will then filter out each habit event that has a map attached to it in which will display it on to the screen of all habit events with a map attached 
 
+<br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
@@ -689,6 +777,9 @@ Open Issues |
 
 <br>
 
+##  Use case 18
+###### US 06.04.01
+###### As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
 Use Case Name | Highlight_events   
 ------------ | -------------
@@ -698,6 +789,8 @@ Trigger	 | Participant selects highlight option on their newsfeed
 Precondition| Participant knows which habit they would like to highlight and the range that they would like to keep at 
 Post Condition | System will then highlight all habit events within that range and display on newsfeed
 
+<br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
@@ -726,3 +819,5 @@ Extends|
 Related Artifacts|
 Notes|
 Open Issues |
+
+<br>
