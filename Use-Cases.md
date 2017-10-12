@@ -98,7 +98,7 @@ Open Issues |
 Use Case Name | Edit_Habit
 ------------ | -------------
 Participating Actors | Participant
-Goal | participant wants to edit their own Habits
+Goal | Participant wants to edit their own Habits
 Trigger	 | Participant selects a Habit from the list in which prompts a new window showing the 	details of the habit and letting them edit it 
 Precondition| Participant knows which habit from their entry they would like to edit 
 Post Condition  | On success, display the habit with the details in which the user can edit thus either leaving the old habit the same or replacing the old entry with a new edited one 
@@ -107,20 +107,17 @@ Post Condition  | On success, display the habit with the details in which the us
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1| Participant taps on any habit they would like to edit from the list of habits
+2| System then prompts them to a new window to edit that habit
+3| After changing the habit the participant can save the entry and replace the old one
+
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+If they removed the date/name/title| Then the system shouldnt be able to save without thoes requirements needed 
+
 
 <br>
 
