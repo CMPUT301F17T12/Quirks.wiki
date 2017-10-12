@@ -6,7 +6,7 @@ _Achievement_ -  Something very good and difficult that you have succeeded in do
 _Drop_ -  To allow item(s) to fall for Participants
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/drop))</sub></br>
 
-_Event Feed_ -  An activity in the Quirk application that updates (= changes) often to show participants' latest information
+_Event Feed_ -  An activity in the Quirks application that updates (= changes) often to show participants' latest information
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/feed))</sub></br>
 
 _Geolocation_ -  A technology that shows the place where you are when using the Quirk application
@@ -18,22 +18,22 @@ _Habit (Quirk)_ - Something that you do often and regularly, sometimes without k
 _Item_ - Something that is part of a participant's inventory
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/drop))</sub></br>
 
-_Log_ -  A full written record of a Quirk
+_Log_ -  A full written record of a Habit/Quirk
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/log))</sub></br>
 
 _Map_ -  A drawing that gives you a particular type of information (nearby friends, events that are followed, or events that are logged with geotags) about a particular area
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/map))</sub></br>
 
-_Occurence_ -  Habit that happens
+_Occurence_ -  Habit/Quirk that happens
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/occurence))</sub></br>
 
 _Participant_ - A person who takes part in or becomes involved in a particular activity
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/participant))</sub></br>
 
-_Profile_ -  A short description of someone's Habit. (Type, title, reason, occurence)
+_Profile_ -  A short description of someone's Habit/Quirk. (Type, title, reason, occurence)
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/profile))</sub></br>
 
-_Reason_ -  The cause of a habit event that provides an excuse or explanation
+_Reason_ -  The cause of a Habit/Quirk event that provides an excuse or explanation
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/reason))</sub></br>
 
 _System_ - A set of programs used together for a particular purpose
