@@ -29,7 +29,7 @@ Basic Flow| user point of view
 Exceptions | What should happen
 ------------ | -------------
 If there is no habit type| System will remind user to decide a type
-If there is no title| System will not save unless this is inputed so it will remind the participant to put a title
+If there is no title| System will not save unless this is inputted so it will remind the participant to put a title
 If there is no date| System will remind user to decide a date 
 
 
@@ -116,7 +116,7 @@ Basic Flow| user point of view
 
 Exceptions | What should happen
 ------------ | -------------
-If they removed the date/name/title| Then the system shouldnt be able to save without thoes requirements needed 
+If they removed the date/name/title| Then the system shouldn't be able to save without those requirements needed 
 
 
 <br>
@@ -195,7 +195,7 @@ Basic Flow| user point of view
 1| In the list of habits of said Participant 
 2| The participant can select the filter in the list to only display today
 3| System then filters out today's habits 
-4| System then displays only todays habits
+4| System then displays only today's habits
 
 <br>
 
@@ -235,7 +235,7 @@ Post Condition  | On success the system will then prompt to a new window display
 Basic Flow| user point of view
 ------------ | -------------
 1| Participants can select instead of seeing today's habits they can choose to view all of their habits
-2| System then displays all habits with a visual and statisical status showing the progress
+2| System then displays all habits with a visual and statistical status showing the progress
 
 
 <br>
@@ -265,10 +265,10 @@ Open Issues |
 Use Case Name | PostHabitevent 
 ------------ | -------------
 Participating Actors | Participant
-Goal | Participant wants to post which habits they have accomplished in which will be posted on their newsfeed 
+Goal | Participant wants to post which habits they have accomplished in which will be posted on their news feed 
 Trigger	 |Participant selects post habit event 
-Precondition|Participant knowns which habit they have accomplished and decides if they want to post it or not 
-Post Condition  | System will then take the entry of that habit that is successfully done in which will then proceed to post it onto the newsfeed 
+Precondition|Participant knows which habit they have accomplished and decides if they want to post it or not 
+Post Condition  | System will then take the entry of that habit that is successfully done in which will then proceed to post it onto the news feed 
 
 <br>
 
@@ -277,7 +277,7 @@ Basic Flow| user point of view
 1|Participant can select a habit from their list of entries
 2|After selecting a habit they can post it as a habit event
 3|System grabs that habit and makes it a habit event
-4|System then post that habit onto the newsfeed
+4|System then post that habit onto the news feed
 
 
 <br>
@@ -330,8 +330,6 @@ Exceptions | What should happen
 ------------ | -------------
 1|
 2|
-3|
-4|
 
 <br>
 
@@ -354,29 +352,26 @@ Open Issues |
 Use Case Name | ViewHabitEvent 
 ------------ | -------------
 Participating Actors | Participant
-Goal | Participant wants to view a certain habit event on their newsfeed 
+Goal | Participant wants to view a certain habit event on their news feed 
 Trigger	 |Participant selects a habit event on their news feed which prompts a view of its details and what habit was accomplished 
-Precondition|Participant knowns which habit event they would like to select in which the system grabs that entry of habit events 
+Precondition|Participant knows which habit event they would like to select in which the system grabs that entry of habit events 
 Post Condition  | System takes the entry of the habit event and on success habit event information is displayed
 
 <br>
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participant will see all habit events on their news feed
+2|Participant can click any of the habit events 
+3|After clicking system will display details of that habit event
+
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
 1|
-2|
-3|
-4|
+
 
 <br>
 
@@ -408,20 +403,16 @@ Post Condition  |System will either replace the old entry if some new details we
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participant will see all habit events on their news feed
+2|Participant can select any of the habit events from the news feed
+3|After selecting a habit event system will let the participant edit any details
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
 1|
-2|
-3|
-4|
+
 
 <br>
 
@@ -444,19 +435,17 @@ Open Issues |
 Use Case Name | DeleteHabitEvent  
 ------------ | -------------
 Participating Actors | Participant
-Goal | 
-Trigger	 |
-Precondition|  
-Post Condition  |
+Goal | Participant wants to select any of the habit events that they posted and delete them from their entries 
+Trigger	 | Participant selects habit events and can select the delete option
+Precondition|  Participant knows which habit event they would like to get rid of 
+Post Condition  | After selecting the delete option the system will then remove that habit event from the list of habit event entries
 <br>
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participant sees their habit events and can select any one of them
+2|After selecting a habit event they can see the delete option to the side of the event
+3|After selecting the delete option the system will remove that habit event 
 
 <br>
 
@@ -773,9 +762,9 @@ Use Case Name | Highlight_events
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant can highlight their own events or their friends events that are within a certain radius of their location
-Trigger	 | Participant selects highlight option on their newsfeed
+Trigger	 | Participant selects highlight option on their news feed
 Precondition| Participant knows which habit they would like to highlight and the range that they would like to keep at 
-Post Condition | System will then highlight all habit events within that range and display on newsfeed
+Post Condition | System will then highlight all habit events within that range and display on news feed
 
 <br>
 
