@@ -48,6 +48,7 @@ Precondition| Participant knows which habit from their entry they would like to 
 Post Condition  | On success, display the habit with the details in which the user can edit thus either leaving the old habit the same or replacing the old entry with a new edited one 
 
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
@@ -88,6 +89,7 @@ Precondition| The Participant knows which habit they would like to see the detai
 Post Condition  | On success, the system displays all the information of that habit that was clicked  
 
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
@@ -168,6 +170,7 @@ Precondition|Participant knows that day it is for them to see what habits to do 
 Post Condition  | System will then display a list of habits and the progress on each habit.
 
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
@@ -206,7 +209,9 @@ Goal |Participant wants to see all of their habits that they currently have and 
 Trigger	 |Participant selects to see all of their habits in the option bar  
 Precondition|Participant knows that they want to see all of their habits or not 
 Post Condition  | On success the system will then prompt to a new window displaying a statistical habit status indicator of each habit that the participant has 
+
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
@@ -237,6 +242,7 @@ Notes|
 Open Issues |
 
 <br>
+
 Use Case Name | PostHabitevent 
 ------------ | -------------
 Participating Actors | Participant
@@ -244,7 +250,9 @@ Goal | Participant wants to post which habits they have accomplished in which wi
 Trigger	 |Participant selects post habit event 
 Precondition|Participant knowns which habit they have accomplished and decides if they want to post it or not 
 Post Condition  | System will then take the entry of that habit that is successfully done in which will then proceed to post it onto the newsfeed 
+
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
@@ -285,6 +293,7 @@ Precondition|The participant knows what photo they would like to add and if they
 Post Condition  | On success the habit event will now have the photo attached to it 
 
 <br>
+
 Basic Flow| user point of view
 ------------ | -------------
 1|
