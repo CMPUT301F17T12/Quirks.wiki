@@ -29,7 +29,7 @@ Basic Flow| user point of view
 Exceptions | What should happen
 ------------ | -------------
 If there is no habit type| System will remind user to decide a type
-If there is no title| System will not save unless this is inputted so it will remind the participant to put a title
+If there is no title| System will not save unless this is inputed so it will remind the participant to put a title
 If there is no date| System will remind user to decide a date 
 
 
@@ -65,20 +65,16 @@ Post Condition  | On success, the system displays all the information of that ha
 
 Basic Flow| user point of view
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|In the list of habits it shows all entries
+2|Participant taps on any entry of the list of habits which will display the details of that habit
+
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+No habit to view | If there is nothing in the list of habit entries then nothing will happen
+
 
 <br>
 
