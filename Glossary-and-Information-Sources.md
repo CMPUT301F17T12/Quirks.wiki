@@ -24,7 +24,7 @@ _Log_ -  A full written record of a Habit/Quirk
 _Map_ -  A drawing that gives you a particular type of information (nearby friends, events that are followed, or events that are logged with geotags) about a particular area
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/map))</sub></br>
 
-_Occurence_ -  Habit/Quirk that happens
+_Occurence_ -  Days of the week in which a Habit/Quirk is scheduled
 <br><sub>(Source: [Cambridge Dictionary](http://dictionary.cambridge.org/dictionary/english/occurence))</sub></br>
 
 _Participant_ - A person who takes part in or becomes involved in a particular activity
