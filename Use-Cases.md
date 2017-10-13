@@ -20,10 +20,10 @@ Post Condition  | On success, create a new habit entry in which will be on our l
 
 Basic Flow| User Perspective
 ------------ | -------------
-1| System prompts participant to a new window
-2| System will ask participant to input Type,Title,Date,Reason
-3| System will also have option for how often it should re occur
-4| System saves the habit and add it into the  participant habit entries
+1      | System prompts participant to a new window
+2      | System will ask participant to input Type,Title,Date,Reason
+3      | System will also have option for how often it should re occur
+4      | System saves the habit and add it into the  participant habit entries
 
 <br>
 
