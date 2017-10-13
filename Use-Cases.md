@@ -1,7 +1,7 @@
-# Use cases:
+# Use Cases:
 &nbsp;
 
-## Use case 1: Create_New_Habit
+## Use Case 1: Create_New_Habit
 ###### US 01.01.01: As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
 ###### US 01.02.01: As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 ###### US 01.06.01: As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
@@ -27,7 +27,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 If there is no habit type| System will remind user to decide a type
 If there is no title| System will not save unless this is inputted so it will remind the participant to put a title
@@ -42,7 +42,7 @@ Constraint| Title can be no longer than 20 characters
 Contraint| Reason can be no longer than 30 characters
 
 <br>
-##  Use case 2: View_Habit
+##  Use Case 2: View_Habit
 ###### US 01.03.01: As a participant, I want to view a given habit and its details.
 &nbsp;
 
@@ -67,13 +67,13 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 No habit to view | If there is nothing in the list of habit entries then nothing will happen
 
 Refined Use Case |Description
 ------------ | -------------
-Includes|Use case 6: All_My_Habits
+Includes|Use Case 6: All_My_Habits
 
 <br>
 
@@ -115,7 +115,7 @@ Extends|Use Case 2 : View_Habit
 
 <br>
 
-##  Use case 4: Delete_Habit
+##  Use Case 4: Delete_Habit
 ###### US 01.05.01: As a participant, I want to delete a habit of mine
 &nbsp;
 
@@ -147,7 +147,7 @@ Extends| Use Case 2: View_Habit
 
 <br>
 
-##  Use case 5: My_Habits_Today 
+##  Use Case 5: My_Habits_Today 
 ###### US 01.07.01: As a participant, I want to see what habits I need to do today.
 &nbsp;
 
@@ -171,7 +171,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 Participant has no habits for that day | The display will tell the user that there are no habits and that they should create one. 
 
@@ -185,7 +185,7 @@ Extends|Use case 6: All_My_Habits
 
 <br>
 
-##  Use case 6: All_My_Habits
+##  Use Case 6: All_My_Habits
 ###### US 01.08.01: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 &nbsp;
 
@@ -216,7 +216,7 @@ The participant has no habits. | The display will tell the user that there are n
 
 <br>
 
-##  Use case 7: Post_Habit_Event
+##  Use Case 7: Post_Habit_Event
 ###### US 02.01.01: As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
 ###### US 02.02.01: As a participant, I want a habit event to have an optional comment of no more than 20 characters.
 &nbsp;
@@ -242,7 +242,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 Participant has already posted that habit to their newsfeed | Application tells the P	articipant they have already posted that habit. 
 Participant tries to publish a habit that hasn't been completed | Application tells the participant that the habit they selected cannot be published
@@ -253,12 +253,12 @@ Participant tries to publish a habit that hasn't been completed | Application te
 Refined Use Case |Description
 ------------ | -------------
 Constraints| Optional comment can be no more of 20 characters 
-Includes|Use case 6: All_My_Habits
-Extends|Use case 9: View_Habit_Event
+Includes|Use Case 6: All_My_Habits
+Extends|Use Case 9: View_Habit_Event
 
 <br>
 
-##  Use case 8: Add_Photo_Habit_Event 
+##  Use Case 8: Add_Photo_Habit_Event 
 ###### US 02.03.01: As a participant, I want a habit event to have an optional photograph to record what happened.
 ###### US 02.07.01: As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 &nbsp;
@@ -284,7 +284,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 Photo permission denied (participant doesn't give permission) | Returns to the creation screen for a habit event, and notifies the user that there was an error grabbing the photo
 Photo selected in incorrect size (too big) | Returns to the creation screen for a habit event, and notifies the user that the photo was too large
@@ -295,13 +295,13 @@ Refined Use Case |Description
 ------------ | -------------
 Constraints| Image should be less than 65536 byte
 Includes|Use Case 9: View_Habit_Event
-Extends| Use case 7: Post_Habit_Event
+Extends| Use Case 7: Post_Habit_Event
 Extends| Use Case 10: Edit_Habit_Event
 
 
 <br>
 
-##  Use case 9: View_Habit_Event
+##  Use Case 9: View_Habit_Event
 ###### US 02.04.01: As a participant, I want to view a given habit event and all its available details.
 &nbsp;
 
@@ -324,22 +324,19 @@ Basic Flow| User Perspective
 
 <br>
 
-Refined Use Case |Description
------------- | -------------
-Extends| Use case 6: All_My_Habits
-
-
-<br>
-
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 The news feed was not updated and the habit event no longer exists| System will display a dialog box to notify the user that the habit event no longer exists
 
+<br>
 
+Refined Use Case |Description
+------------ | -------------
+Extends| Use Case 6: All_My_Habits
 
 <br>
 
-##  Use case 10: Edit_Habit_Event
+##  Use Case 10: Edit_Habit_Event
 ###### US 02.05.01: As a participant, I want to edit the details of a habit event of mine.
 &nbsp;
 
@@ -362,7 +359,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 Event feed is empty|A text will be displayed in the center of the screen telling the particpants there is no events
 
@@ -371,12 +368,12 @@ Event feed is empty|A text will be displayed in the center of the screen telling
 
 Refined Use Case |Description
 ------------ | -------------
-Includes|Use case 6: All_My_Habits
+Includes|Use Case 6: All_My_Habits
 Extends|Use Case 9: View_Habit_Event
 
 <br>
 
-##  Use case 11: Delete_Habit_Event
+##  Use Case 11: Delete_Habit_Event
 ###### US 02.06.01: As a participant, I want to delete a habit event of mine.
 &nbsp;
 
@@ -399,7 +396,7 @@ Basic Flow| User Perspective
 <br>
 Refined Use Case |Description
 ------------ | -------------
-Includes|Use case 6: All_My_Habits
+Includes|Use Case 6: All_My_Habits
 Extends|Use Case 9: View_Habit_Event
 
 <br>
@@ -408,7 +405,7 @@ Extends|Use Case 9: View_Habit_Event
 
 
 
-##  Use case 12: Habit_Profile
+##  Use Case 12: Habit_Profile
 ###### US 03.01.01: As a participant, I want to be uniquely identifiable.
 &nbsp;
 
@@ -433,7 +430,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 If the username exists in the database| Then the system will display dialog box to notify the particpant that the username entered is already used.
 
@@ -444,7 +441,7 @@ If the username exists in the database| Then the system will display dialog box 
 
 
 
-##  Use case 13: Filter_Habit_History 
+##  Use Case 13: Filter_Habit_History 
 ###### US 04.01.01: As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 ###### US 04.02.01: As a participant, I want to filter my habit history list to show only a particular type of habit.
 ###### US 04.03.01: As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
@@ -470,7 +467,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 If there is no habits at all| Then the system should prompt the participant to enter a new habit 
 when in offline mode with no connection| then the system should still be able to filter using the local habit entries 
@@ -479,13 +476,13 @@ when in offline mode with no connection| then the system should still be able to
 
 Refined Use Case |Description
 ------------ | -------------
-Extends|Use case 6: All_My_Habits
+Extends|Use Case 6: All_My_Habits
 
 
 <br>
 
 # Habit Following and Sharing
-##  Use case 14: Follow_Friend
+##  Use Case 14: Follow_Friend
 ###### US 05.01.01: As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 &nbsp;
 
@@ -511,13 +508,13 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 When the participant sends a request but system doesn't send it at all| The system should notify the participant when a request is sent at least to notify the student that system has sent it 
 
 <br>
 
-##  Use case 15: Permission_for_Friend 
+##  Use Case 15: Permission_for_Friend 
 ###### US 05.02.01: As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 &nbsp;
 
@@ -540,14 +537,14 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 If participant cancels the request and does nothing| The system should display error and ask the user to cancel the request again 
 
 <br>
 
 
-##  Use case 16: View_List_of_Habits_Statuses
+##  Use Case 16: View_List_of_Habits_Statuses
 ###### US 05.03.01: As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
 &nbsp;
 
@@ -570,14 +567,14 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 Particpant has no friends| The system will display a text message in the center of the display "Go make friends"
 
 <br>
 
 # Geolocation and Maps
-##  Use case 17: Add_Location_To_Habit_Event
+##  Use Case 17: Add_Location_To_Habit_Event
 ###### US 06.01.01: As a participant, I want to optionally attach my current location to a habit event.
 &nbsp;
 
@@ -599,7 +596,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Exceptions | What Should Happen
 ------------ | -------------
 If the current location cannot be found| The system informs the participant to try again in which the owner can try again or decide to cancel it 
 
@@ -608,11 +605,11 @@ If the current location cannot be found| The system informs the participant to t
 Refined Use Case |Description
 ------------ | -------------
 Includes|Use Case 9: View_Habit_Event
-Extends| Use case 7: Post_Habit_Event
+Extends| Use Case 7: Post_Habit_Event
 Extends| Use Case 10: Edit_Habit_Event
 <br>
 
-##  Use case 18: Filter_Habit_Event_Location
+##  Use Case 18: Filter_Habit_Event_Location
 ###### US 06.02.01: As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 ###### US 06.03.01: As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 &nbsp;
@@ -644,7 +641,7 @@ Particpants have no habit events|System will display a message in the center of 
 
 <br>
 
-##  Use case 19: Highlight_Events 
+##  Use Case 19: Highlight_Events 
 ###### US 06.04.01: As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 &nbsp;
 
@@ -695,13 +692,13 @@ Basic Flow| User Perspective
 Refined Use Case | Description
 ------------ | -------------
 Extends|Use Case 9: View_Habit_Event
-Extends| Use case 7: Post_Habit_Event
+Extends| Use Case 7: Post_Habit_Event
 Extends| Use Case 10: Edit_Habit_Event
 
 <br>
 
 # "Wow" Factor
-## Use case 21: Trophy_Hunt 
+## Use Case 21: Trophy_Hunt 
 ##### US 08.01.01 : As a participant, I want to log in to a habit event and have chance to receive a tradeable rare trophy
 
 &nbsp;
@@ -725,4 +722,4 @@ Basic Flow| User Perspective
 
 Refined Use Case | Description
 ------------ | -------------
-Extends| Use case 7: Post_Habit_Event
+Extends| Use Case 7: Post_Habit_Event
