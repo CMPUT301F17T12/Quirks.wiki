@@ -60,11 +60,11 @@ Deliverables will include:
 ### User Stories to be implemented:
 | Use Case Number  | Use Case  | User Story  |  Description |
 |:-:|---|---|---|
-| 14 | Follow_Friend  | 05.01.01 | As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event. |
-| 15 | Permission_for_Friend  | 05.02.01 | As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event. |
+| 15 | Follow_Friend  | 05.01.01 | As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event. |
+| 16 | Permission_for_Friend  | 05.02.01 | As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event. |
 | ?? | ?? | 05.03.01 | As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title. |
-| 16 | Add_Location_To_Habit_Event  | 06.01.01 | As a participant, I want to optionally attach my current location to a habit event. |
-| 17 | Filter_Habit_Event_Location | 06.02.01 | As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list. |
+| 17 | Add_Location_To_Habit_Event  | 06.01.01 | As a participant, I want to optionally attach my current location to a habit event. |
+| 18 | Filter_Habit_Event_Location | 06.02.01 | As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list. |
 |   |   | 06.03.01 | As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following. |
-| 18 | Highlight_Events | 06.04.01 | As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location. |
+| 19 | Highlight_Events | 06.04.01 | As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location. |
 | ?? | ?? | 07.01.01 | ?? |
