@@ -34,7 +34,6 @@ Deliverables will include:
 |   |   | 04.02.01 | As a participant, I want to filter my habit history list to show only a particular type of habit. |
 |   |   | 04.03.01  | As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word. |
 &nbsp;
-&nbsp;
 
 ## Second Prototype (Project Part 5)
 
