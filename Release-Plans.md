@@ -26,10 +26,11 @@ Deliverables will include:
 | 7 | Post_Habit_Event | 02.01.01 | As a participant, I want to add a habit event to my habit history when I have done a habit as planned. |
 |   |   | US 02.02.01  | As a participant, I want a habit event to have an optional comment of no more than 20 characters. |
 | 8 | Add_Photo_Habit_Event  | 02.03.01  | As a participant, I want a habit event to have an optional photograph to record what happened. |
+|  |   | 02.07.01 | As a system administrator, I want the storage for each photographic image to be under 65536 bytes. |
 | 9 | View_Habit_Event  | 02.04.01 | As a participant, I want to view a given habit event and all its available details. |
 | 10 | Edit_Habit_Event | 02.05.01 | As a participant, I want to edit the details of a habit event of mine. |
 | 11 | Delete_Habit_Event  | 02.06.01 | As a participant, I want to delete a habit event of mine. |
-| 12 | Is_Image_Under_Bytes  | 02.07.01 | As a system administrator, I want the storage for each photographic image to be under 65536 bytes. |
+
 | 13  | Habit_Profile  | 03.01.01 | As a participant, I want to be uniquely identifiable. |
 | 14 | Filter_Habit_History  | 04.01.01  | As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first). |
 |   |   | 04.02.01 | As a participant, I want to filter my habit history list to show only a particular type of habit. |
@@ -60,11 +61,12 @@ Deliverables will include:
 ### User Stories to be implemented:
 | Use Case Number  | Use Case  | User Story  |  Description |
 |:-:|---|---|---|
-| 15 | Follow_Friend  | 05.01.01 | As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event. |
-| 16 | Permission_for_Friend  | 05.02.01 | As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event. |
-| ?? | ?? | 05.03.01 | As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title. |
+| 14 | Follow_Friend  | 05.01.01 | As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event. |
+| 15 | Permission_for_Friend  | 05.02.01 | As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event. |
+| 16 | View_List_of_Habits_Statuses | 05.03.01 | As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title. |
 | 17 | Add_Location_To_Habit_Event  | 06.01.01 | As a participant, I want to optionally attach my current location to a habit event. |
 | 18 | Filter_Habit_Event_Location | 06.02.01 | As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list. |
 |   |   | 06.03.01 | As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following. |
 | 19 | Highlight_Events | 06.04.01 | As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location. |
-| ?? | ?? | 07.01.01 | ?? |
+| 20 | Offline_Behaviour | 07.01.01 | As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event. |
+| 21 | Trophy_Hunt | 08.01.01 | As a participant, I want to log a habit event and have chance to receive a tradable rare trophy. |
