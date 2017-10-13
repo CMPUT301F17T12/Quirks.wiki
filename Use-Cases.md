@@ -1,5 +1,3 @@
-<!--- THIS IS A BIG OLE COMMENT -->
-
 # Use cases:
 &nbsp;
 
@@ -206,7 +204,7 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1| If the participant has no habits for that day, then the display will tell the user that there are no habits and that they should create one. 
+Participant has no habits for that day | The display will tell the user that there are no habits and that they should create one. 
 
 
 <br>
@@ -248,7 +246,8 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1|[To do ]
+The participant has no habits. | The display will tell the user that there are no habits and that they should create one. 
+
 
 <br>
 
@@ -292,8 +291,8 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
+Participant has already posted that habit to their newsfeed | Application tells the participant they have already posted that habit. 
+Participant tries to publish a habit that hasn't been completed | Application tells the participant that the habit they selected cannot be published
 
 
 <br>
@@ -337,8 +336,8 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
+Photo permission denied (participant doesn't give permission) | Returns to the creation screen for a habit event, and notifies the user that there was an error grabbing the photo
+Photo selected in incorrect size (too big) | Returns to the creation screen for a habit event, and notifies the user that the photo was too large
 
 <br>
 
