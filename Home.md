@@ -7,7 +7,10 @@ Quirks is a project for CMPUT 301 Fall 2017. Quirks assists the user in forming 
 
 ### Table of Contents:
 [User Interface Mockup: ](https://github.com/CMPUT301F17T12/Quirks/wiki/User-Interface-Mockup-&-Storyboard)
+
 [Use Cases: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Use-Cases)
+
 [Release Plan: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Release-Plans)
+
 [Glossary: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Glossary-and-Information-Sources)
 
