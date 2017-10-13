@@ -18,7 +18,7 @@ Post Condition  | On success, create a new habit entry in which will be on our l
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1| System prompts participant to a new window
 2| System will ask participant to input Type,Title,Date,Reason
@@ -65,7 +65,7 @@ Post Condition  | On success, the system displays all the information of that ha
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|In the list of habits it shows all entries
 2|Participant taps on any entry of the list of habits which will display the details of that habit
@@ -107,7 +107,7 @@ Post Condition  | On success, display the habit with the details in which the us
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1| Participant taps on any habit they would like to edit from the list of habits
 2| System then prompts them to a new window to edit that habit
@@ -150,7 +150,7 @@ Post Condition  | On success, the habit is now deleted from the entries of habit
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1| Participant selects a habit from the many habits in the list 
 2| System then prompts to Edit Window
@@ -193,7 +193,7 @@ Post Condition  | System will then display a list of habits and the progress on 
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1| In the list of habits of said Participant 
 2| The participant can select the filter in the list to only display today
@@ -236,7 +236,7 @@ Post Condition  | On success the system will then prompt to a new window display
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1| Participants can select instead of seeing today's habits they can choose to view all of their habits
 2| System then displays all habits with a visual and statistical status showing the progress
@@ -278,7 +278,7 @@ Post Condition  | System will then take the entry of that habit that is successf
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|Participant can select a habit from their list of entries
 2|After selecting a habit they can post it as a habit event
@@ -323,7 +323,7 @@ Post Condition  | On success the habit event will now have the photo attached to
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|When the participant is creating a new habit event
 2|There will be a option to add a photo
@@ -367,7 +367,7 @@ Post Condition  | System takes the entry of the habit event and on success habit
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|Participant will see all habit events on their news feed
 2|Participant can click any of the habit events 
@@ -410,7 +410,7 @@ Post Condition  |System will either replace the old entry if some new details we
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|Participant will see all habit events on their news feed
 2|Participant can select any of the habit events from the news feed
@@ -451,7 +451,7 @@ Precondition|  Participant knows which habit event they would like to get rid of
 Post Condition  | After selecting the delete option the system will then remove that habit event from the list of habit event entries
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|Participant sees their habit events and can select any one of them
 2|After selecting a habit event they can see the delete option to the side of the event
@@ -495,7 +495,7 @@ Post Condition  |If the photo is under 65536 byte then the habit event can be po
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|
 2|
@@ -547,7 +547,7 @@ Post Condition  |On success the system will then go through the habit entry’s 
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|
 2|
@@ -594,7 +594,7 @@ Post Condition  |On success the system will then grab the habits of another part
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|
 2|
@@ -640,7 +640,7 @@ Post Condition  |On success the user will enable that other user to be able to v
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|
 2|
@@ -687,7 +687,7 @@ Post Condition |  On success the system will post a map of the pined current loc
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|
 2|
@@ -734,7 +734,7 @@ Post Condition | On success the system will then filter out each habit event tha
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|
 2|
@@ -780,7 +780,7 @@ Post Condition | System will then highlight all habit events within that range a
 
 <br>
 
-Basic Flow| user point of view
+Basic Flow| User Perspective
 ------------ | -------------
 1|
 2|
