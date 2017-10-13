@@ -35,10 +35,11 @@ If there is no date| System will remind user to decide a date
 
 
 <br>
-Refined Use Case|Description
+
+Refined Use Case |Description
 ------------ | -------------
-Constraint| Title can be no longer than 20 characters
-Contraint| Reason can be no longer than 30 characters
+Constraint|Title can be no longer than 20 characters
+Constraint|Reason can be no longer than 30 characters
 
 <br>
 
@@ -746,6 +747,9 @@ Basic Flow| User Perspective
 3|After recieving the trophy they can see the all the trophys that they have collected 
 
 <br>
+
 Refined Use Case |Description
 ------------ | -------------
-Extends| Use case 7: Post_Habit_Event
+Extends|Use case 7: Post_Habit_Event
+
+<br>
