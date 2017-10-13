@@ -50,6 +50,7 @@ Open Issues |
 
 ##  Use case 2: View_Habit
 ###### US 01.03.01: As a participant, I want to view a given habit and its details.
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -93,7 +94,7 @@ Open Issues |
 
 ##  Use case 3: Edit_Habit
 ###### US 01.04.01: As a participant, I want to edit the details of a habit of mine.
-
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -136,6 +137,7 @@ Open Issues |
 
 ##  Use case 4: Delete_Habit
 ###### US 01.05.01: As a participant, I want to delete a habit of mine
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -178,7 +180,7 @@ Open Issues |
 
 ##  Use case 5: My_Habits_Today 
 ###### US 01.07.01: As a participant, I want to see what habits I need to do today.
-
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -221,6 +223,7 @@ Open Issues |
 
 ##  Use case 6: All_My_Habits
 ###### US 01.08.01: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
+&nbsp;
 
 Characteristics | Description  
 ------------ | -------------
@@ -262,6 +265,7 @@ Open Issues |
 ##  Use case 7: Post_Habit_Event
 ###### US 02.01.01: As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
 ###### US 02.02.01: As a participant, I want a habit event to have an optional comment of no more than 20 characters.
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -306,6 +310,7 @@ Open Issues |
 
 ##  Use case 8: Add_Photo_Habit_Event 
 ###### US 02.03.01: As a participant, I want a habit event to have an optional photograph to record what happened.
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -349,6 +354,7 @@ Open Issues |
 
 ##  Use case 9: View_Habit_Event
 ###### US 02.04.01: As a participant, I want to view a given habit event and all its available details.
+&nbsp;
 
 Characteristics | Description 
 ------------ | -------------
@@ -391,6 +397,7 @@ Open Issues |
 
 ##  Use case 10: Edit_Habit_Event
 ###### US 02.05.01: As a participant, I want to edit the details of a habit event of mine.
+&nbsp;
 
 Characteristics | Description  
 ------------ | -------------
@@ -432,6 +439,7 @@ Open Issues |
 
 ##  Use case 11: Delete_Habit_Event
 ###### US 02.06.01: As a participant, I want to delete a habit event of mine.
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -474,6 +482,7 @@ Open Issues |
 
 ##  Use case 12: Is_Image_Under_Bytes
 ###### US 02.07.01: As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+&nbsp;
 
 Characteristics | Description  
 ------------ | -------------
@@ -525,7 +534,7 @@ Open Issues |
 ###### US 04.01.01: As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 ###### US 04.02.01: As a participant, I want to filter my habit history list to show only a particular type of habit.
 ###### US 04.03.01: As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
-
+&nbsp;
 
 Characteristics | Description 
 ------------ | -------------
@@ -572,7 +581,7 @@ Open Issues |
 # Habit Following and Sharing
 ##  Use case 14: Follow_Friend
 ###### US 05.01.01: As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
-
+&nbsp;
 
 Characteristics | Description   
 ------------ | -------------
@@ -618,6 +627,7 @@ Open Issues |
 
 ##  Use case 15: Permission_for_Friend 
 ###### US 05.02.01: As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
+&nbsp;
 
 Characteristics | Description  
 ------------ | -------------
@@ -664,7 +674,7 @@ Open Issues |
 # Geolocation and Maps
 ##  Use case 16: Add_Location_To_Habit_Event
 ###### US 06.01.01: As a participant, I want to optionally attach my current location to a habit event.
-
+&nbsp;
 
 Characteristics | Description   
 ------------ | -------------
@@ -711,7 +721,7 @@ Open Issues |
 ##  Use case 17: Filter_Habit_Event_Location
 ###### US 06.02.01: As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 ###### US 06.03.01: As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
-
+&nbsp;
 
 Characteristics | Description  
 ------------ | -------------
@@ -757,6 +767,7 @@ Open Issues |
 
 ##  Use case 18: Highlight_Events 
 ###### US 06.04.01: As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
+&nbsp;
 
 Characteristics | Description   
 ------------ | -------------
