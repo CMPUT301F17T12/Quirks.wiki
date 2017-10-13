@@ -47,6 +47,11 @@ _Type_ -  A particular group of Habits/Quirks that share similar characteristics
 
 <br></br>
 
+## Open Source License
+[LICENSE](../../blob/master/LICENSE)
+
+<br></br>
+
 ## Useful Links
 [University of Alberta Code of Student Behaviour](http://www.governance.ualberta.ca/CodesofConductandResidenceCommunityStandards/CodeofStudentBehaviour.aspx)
 <br>[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)</br>
