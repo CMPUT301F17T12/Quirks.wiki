@@ -1,3 +1,5 @@
+<!--- THIS IS A BIG OLE COMMENT -->
+
 # Use cases:
 &nbsp;
 
@@ -204,7 +206,7 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1| [ think of one] 
+1| If the participant has no habits for that day, then the display will tell the user that there are no habits and that they should create one. 
 
 
 <br>
