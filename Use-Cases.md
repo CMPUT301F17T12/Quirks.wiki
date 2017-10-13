@@ -4,9 +4,9 @@
 ## Use case 1: Create_New_Habit
 ###### US 01.01.01, US 01.02.01, and 01.06.01
 
-###### As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
-###### As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
-###### As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
+* As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
+* As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
+* As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
 
 Characteristics | Description
