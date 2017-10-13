@@ -1,43 +1,43 @@
 ## UI Mockup
 The images that follow are our initial mock-ups for the user interface. Note that there may be multiple changes to the UI throughout the project.
 
-# Login Page
+### Login Page
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/login.png|alt=login]]
 
-# News Feed
+### News Feed
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/newsfeed.png|alt=newsfeed]]
 
-# Habits (Quirks) List
+### Habits (Quirks) List
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/myquirks.png|alt=myquirks]]
 
-# New Quirk
+### New Quirk
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/newquirk.png|alt=newquirk]]
 
-# Edit Quirk
+### Edit Quirk
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/editquirk.png|alt=editquirk]]
 
-# Events list per Quirk
+### Events list per Quirk
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/eventlist.png|alt=eventlist]]
 
-# New Event
+### New Event
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/newevent.png|alt=newevent]]
 
-# Edit Event
+### Edit Event
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/editevent.png|alt=editevent]]
 
-# Friendslist
+### Friendslist
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/friendslist.png|alt=friendslist]]
 
-# Friend Requests
+### Friend Requests
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/requests.png|alt=requests]]
 
-# Friend's event feed
+### Friend's event feed
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/friendsfeed.png|alt=friendsfeed]]
 
-# Geomaps
+### Geomaps
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/geomap.png|alt=geomap]]
 
-# Drops
+### Drops
 [[https://raw.githubusercontent.com/CMPUT301F17T12/Quirks/master/doc/images/mockup/drops.png|alt=drops]]
 
 ## Storyboard
