@@ -42,7 +42,7 @@ Constraint| Title can be no longer than 20 characters
 Contraint| Reason can be no longer than 30 characters
 
 <br>
-##  Use Case 2: View_Habit
+## Use Case 2: View_Habit
 ###### US 01.03.01: As a participant, I want to view a given habit and its details.
 &nbsp;
 
@@ -394,6 +394,7 @@ Basic Flow| User Perspective
 3|After selecting the delete option the system will remove that habit event 
 
 <br>
+
 Refined Use Case |Description
 ------------ | -------------
 Includes|Use Case 6: All_My_Habits
