@@ -33,8 +33,9 @@ Deliverables will include:
 | 14 | Filter_Habit_History  | 04.01.01  | As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first). |
 |   |   | 04.02.01 | As a participant, I want to filter my habit history list to show only a particular type of habit. |
 |   |   | 04.03.01  | As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word. |
-
 &nbsp;
+&nbsp;
+
 ## Second Prototype (Project Part 5)
 
 The second prototype of Quirks will add user-to-user interaction and location tracking to the app. This will include features such as the ability to follow a user, get a user's habits, and attach a location to each habit.
