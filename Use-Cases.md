@@ -7,7 +7,7 @@
 * As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
 * As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 * As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
-
+&nbsp;
 
 Characteristics | Description
 ------------ | -------------
@@ -56,6 +56,7 @@ Open Issues |
 
 Characteristics | Description
 ------------ | -------------
+Name | View_Habit
 Participating Actors | Participant
 Goal | Participant views the details of their own Habits
 Trigger	 | Participant selects a habit from the list of habit entries
@@ -100,6 +101,7 @@ Open Issues |
 
 Characteristics | Description
 ------------ | -------------
+Name | Edit_Habit
 Participating Actors | Participant
 Goal | Participant wants to edit their own Habits
 Trigger	 | Participant selects a Habit from the list in which prompts a new window showing the 	details of the habit and letting them edit it 
@@ -142,6 +144,7 @@ Open Issues |
 
 Characteristics | Description
 ------------ | -------------
+Name | Delete_Habit
 Participating Actors | Participant
 Goal | Participant wants to delete a habit from their own list of habits
 Trigger	 | Participant selects a habit from the list of habits in which will then prompt a window that lets them delete it 
@@ -178,13 +181,14 @@ Open Issues |
 
 <br>
 
-##  Use case 5
+##  Use case 5: My_Habits_Today 
 ###### US 01.07.01
 ###### As a participant, I want to see what habits I need to do today.
 
 
-Use Case Name | My_Habits_Today 
+Characteristics | Description
 ------------ | -------------
+Name | My_Habits_Today 
 Participating Actors | Participant
 Goal | Participant wants to see what habits they have to do today 
 Trigger	 |Participant selects on their own profile in which displays a progress of their habits 
@@ -221,12 +225,13 @@ Open Issues |
 
 <br>
 
-##  Use case 6
+##  Use case 6: All_My_Habits
 ###### US 01.08.01
 ###### As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
-Use Case Name | All_My_Habits 
+Characteristics | Description  
 ------------ | -------------
+Name | All_My_Habits
 Participating Actors | Participant
 Goal |Participant wants to see all of their habits that they currently have and see the progress of each habit 
 Trigger	 |Participant selects to see all of their habits in the option bar  
@@ -261,12 +266,13 @@ Open Issues |
 
 <br>
 
-##  Use case 7
+##  Use case 7: Post_Habit_Event
 ###### US 02.01.01
 ###### As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
 
-Use Case Name | Post_Habit_Event 
+Characteristics | Description
 ------------ | -------------
+Name | Post_Habit_Event
 Participating Actors | Participant
 Goal | Participant wants to post which habits they have accomplished in which will be posted on their news feed 
 Trigger	 |Participant selects post habit event 
@@ -305,12 +311,13 @@ Open Issues |
 
 <br>
 
-##  Use case 8
+##  Use case 8: Add_Photo_Habit_Event 
 ###### US 02.03.01
 ###### As a participant, I want a habit event to have an optional photograph to record what happened.
 
-Use Case Name | Add_Photo_Habit_Event 
+Characteristics | Description
 ------------ | -------------
+Name | Add_Photo_Habit_Event 
 Participating Actors | Participant
 Goal | When the participant is creating a new habit event they can add a optional photo along with that habit event that they created 
 Trigger	 |When the participant is creating a new habit event they can select if they would like to add a photo or not 
@@ -348,12 +355,13 @@ Open Issues |
 
 <br>
 
-##  Use case 9
+##  Use case 9: View_Habit_Event
 ###### US 02.04.01
 ###### As a participant, I want to view a given habit event and all its available details.
 
-Use Case Name | ViewHabitEvent 
+Characteristics | Description 
 ------------ | -------------
+Name | ViewHabitEvent
 Participating Actors | Participant
 Goal | Participant wants to view a certain habit event on their news feed 
 Trigger	 |Participant selects a habit event on their news feed which prompts a view of its details and what habit was accomplished 
@@ -390,12 +398,13 @@ Open Issues |
 
 <br>
 
-##  Use case 10
+##  Use case 10: Edit_Habit_Event
 ###### US 02.05.01
 ###### As a participant, I want to edit the details of a habit event of mine.
 
-Use Case Name | Edit_Habit_Event  
+Characteristics | Description  
 ------------ | -------------
+Name | Edit_Habit_Event
 Participating Actors | Participant
 Goal | Participant selects a given habit event and edits the details of it
 Trigger	 |Participant selects which habit event they would like to edit 
@@ -431,12 +440,13 @@ Open Issues |
 
 <br>
 
-##  Use case 11
+##  Use case 11: Delete_Habit_Event
 ###### US 02.06.01
 ###### As a participant, I want to delete a habit event of mine.
 
-Use Case Name | Delete_Habit_Event  
+Characteristics | Description
 ------------ | -------------
+Name | Delete_Habit_Event
 Participating Actors | Participant
 Goal | Participant wants to select any of the habit events that they posted and delete them from their entries 
 Trigger	 | Participant selects habit events and can select the delete option
@@ -473,12 +483,13 @@ Open Issues |
 
 <br>
 
-##  Use case 12
+##  Use case 12: Is_Image_Under_Bytes
 ###### US 02.07.01
 ###### As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
-Use Case Name | Is_Image_Under_Bytes  
+Characteristics | Description  
 ------------ | -------------
+Name | Is_Image_Under_Bytes
 Participating Actors | System Admin
 Goal | Check if any image that was added to the habit event is under 65536 byte
 Trigger	 | When an optional photo is posted with the habit event the system will proceed to check the size 
@@ -522,7 +533,7 @@ Open Issues |
 
 
 
-##  Use case 13
+##  Use case 13: Filter_Habit_History 
 ###### US 04.01.01 and US 04.02.01 and US 04.03.01
 
 ###### As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
@@ -530,8 +541,9 @@ Open Issues |
 ######	As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 
 
-Use Case Name | Filter_Habit_History   
+Characteristics | Description 
 ------------ | -------------
+Name: Filter_Habit_History 
 Participating Actors | Participant
 Goal | Participant wants to filter the habit given type of information be it type of habit or comments that contains a given word
 Trigger	 | In the habit list the participant can select the filter option to only display those habits that follow those conditions  
@@ -572,13 +584,14 @@ Open Issues |
 <br>
 
 # Habit Following and Sharing
-##  Use case 14
+##  Use case 14: Follow_Friend
 ###### US 05.01.01
 ###### As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 
 
-Use Case Name | Follow_Friend   
+Characteristics | Description   
 ------------ | -------------
+Name | Follow_Friend
 Participating Actors | Participant
 Goal | Participant wants to be able to follow another user on their habits and see its most recent events 
 Trigger	 | Participant selects follow option on their friends list   
@@ -618,12 +631,13 @@ Open Issues |
 
 <br>
 
-##  Use case 15
+##  Use case 15: Permission_for_Friend 
 ###### US 05.02.01
 ###### As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
-Use Case Name | Permission_for_Friend   
+Characteristics | Description  
 ------------ | -------------
+Name | Permission_for_Friend 
 Participating Actors | Participant
 Goal | Let other participants look at my habit entries and let them see the progress of each habit entry 
 Trigger	 | When another participant wants permission the system will indicate that another participant would like to be able to see our habit entries and progress 
@@ -664,13 +678,14 @@ Open Issues |
 <br>
 
 # Geolocation and Maps
-##  Use case 16
+##  Use case 16: Add_Location_To_Habit_Event
 ###### US 06.01.01
 ###### As a participant, I want to optionally attach my current location to a habit event.
 
 
-Use Case Name | Add_Location_To_Habit_Event   
+Characteristics | Description   
 ------------ | -------------
+Name | Add_Location_To_Habit_Event
 Participating Actors | Participant
 Goal | Participant will be asked if they would like to attach their current location to that habit event 
 Trigger	 | When adding a habit event the system will have a option to let the user if they would like to add their current location or not  
@@ -710,14 +725,15 @@ Open Issues |
 
 <br>
 
-##  Use case 17
+##  Use case 17: Filter_Habit_Event_Location
 ###### US 06.02.01 and US 06.03.01
 ###### As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 ###### As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 
 
-Use Case Name | Filter_Habit_Event_Location   
+Characteristics | Description  
 ------------ | -------------
+Name | Filter_Habit_Event_Location
 Participating Actors | Participant
 Goal | Participant wants to filter out the habit events that have a map attached along with their habit event in which will display a list of habit events from their own habit events and their friends habit events that have a map attached 
 Trigger	 | Participant will click on a button to let them filter out their habit event to habit events with just maps/locations   
@@ -757,12 +773,13 @@ Open Issues |
 
 <br>
 
-##  Use case 18
+##  Use case 18: Highlight_Events 
 ###### US 06.04.01
 ###### As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
-Use Case Name | Highlight_Events   
+Characteristics | Description   
 ------------ | -------------
+Name | Highlight_Events 
 Participating Actors | Participant
 Goal | Participant can highlight their own events or their friends events that are within a certain radius of their location
 Trigger	 | Participant selects highlight option on their news feed
