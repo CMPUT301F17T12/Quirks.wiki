@@ -36,18 +36,6 @@ If there is no date| System will remind user to decide a date
 
 <br>
 
-Refined Use Case |Description
------------- | -------------
-Qualities|
-Constraints|
-Includes|
-Extends|
-Related Artifacts|
-Notes|
-Open Issues |
-
-<br>
-
 ##  Use case 2: View_Habit
 ###### US 01.03.01: As a participant, I want to view a given habit and its details.
 &nbsp;
@@ -156,13 +144,6 @@ Basic Flow| User Perspective
 2| System then prompts to Edit Window
 3| Which will then have a delete option if selected
 4| System will now delete that entry from the list of habits
-
-<br>
-
-Exceptions | What should happen
------------- | -------------
-1| [think of one alex]
-
 
 <br>
 
@@ -343,13 +324,8 @@ Photo selected in incorrect size (too big) | Returns to the creation screen for 
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
-Includes|
-Extends|
-Related Artifacts|
-Notes|
-Open Issues |
+Constraints| Image should be less than 65536 byte
+
 
 <br>
 
@@ -469,17 +445,6 @@ Exceptions | What should happen
 
 <br>
 
-Refined Use Case |Description
------------- | -------------
-Qualities|
-Constraints|
-Includes|
-Extends|
-Related Artifacts|
-Notes|
-Open Issues |
-
-<br>
 
 ##  Use case 12: Is_Image_Under_Bytes
 ###### US 02.07.01: As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
@@ -550,11 +515,10 @@ Post Condition  |On success the system will then go through the habit entry’s 
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1| Participant on their feed they can select the filter option
+2| Filter option prompts to ask how they would like to filter out the habits
+3| System then takes the option from the participant and proceeds to filter out the habits
+4| System then displays only those habits that fit the filter
 
 <br>
 
