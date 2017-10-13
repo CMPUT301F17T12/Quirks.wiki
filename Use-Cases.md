@@ -784,20 +784,8 @@ Post Condition | System will then highlight all habit events within that range a
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
-
-<br>
-
-Exceptions | What should happen
------------- | -------------
-1|
-2|
-3|
-4|
+1|Participant can select Nearby checkbox
+2|System will then display only the habits events within that radius from the current location
 
 <br>
 
