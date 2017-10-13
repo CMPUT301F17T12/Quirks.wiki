@@ -753,3 +753,7 @@ Notes|
 Open Issues |
 
 <br>
+
+#Offline Behavior
+## Use case 19: 
+##### US 07.01.01 : As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
