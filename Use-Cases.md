@@ -691,20 +691,14 @@ Post Condition |  On success the system will post a map of the pined current loc
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participant can select the option if they want to add their current location
+2|If selected the system will then add the current location to their habit event
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+If the current location cannot be found| The system informs the participant to try again in which the owner can try again or decide to cancel it 
 
 <br>
 
