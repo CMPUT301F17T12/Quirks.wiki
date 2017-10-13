@@ -36,13 +36,12 @@ If there is no date| System will remind user to decide a date
 
 <br>
 
-Refined Use Case |Description
+Refined Use Case | Description
 ------------ | -------------
-Constraint|Title can be no longer than 20 characters
-Constraint|Reason can be no longer than 30 characters
+Constraint| Title can be no longer than 20 characters
+Contraint| Reason can be no longer than 30 characters
 
 <br>
-
 ##  Use case 2: View_Habit
 ###### US 01.03.01: As a participant, I want to view a given habit and its details.
 &nbsp;
@@ -547,13 +546,6 @@ If participant cancels the request and does nothing| The system should display e
 
 <br>
 
-Refined Use Case |Description
------------- | -------------
-Includes|
-Extends|
-
-<br>
-
 
 ##  Use case 16: View_List_of_Habits_Statuses
 ###### US 05.03.01: As a participant, I want to view as a list the habit statuses of the participants I am granted to follow, ordered by participant identifier then habit title.
@@ -638,32 +630,17 @@ Post Condition | On success the system will then filter out each habit event tha
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participant will select the Quirk Map tab
+2|Select Following to see a map of the recent habits events from followed participants
+3|Select My Events to see a map of the habit events from the Particpant's habit history list
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+Participant are following no other participants|System will display a message in the center of the screen to notify the user that the Participant is not following any participants
+Particpants have no habit events|System will display a message in the center of the screen to notify the user that the Participant has no habit events
 
-<br>
-
-Refined Use Case |Description
------------- | -------------
-Qualities|
-Constraints|
-Includes|
-Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
@@ -687,9 +664,7 @@ Basic Flow| User Perspective
 1|Participant can select Nearby checkbox
 2|System will then display only the habits events within that radius from the current location
 
-<br>
 
-\\
 
 <br>
 
@@ -717,7 +692,7 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
+Refined Use Case | Description
 ------------ | -------------
 Extends|Use Case 9: View_Habit_Event
 Extends| Use case 7: Post_Habit_Event
@@ -748,8 +723,6 @@ Basic Flow| User Perspective
 
 <br>
 
-Refined Use Case |Description
+Refined Use Case | Description
 ------------ | -------------
-Extends|Use case 7: Post_Habit_Event
-
-<br>
+Extends| Use case 7: Post_Habit_Event
