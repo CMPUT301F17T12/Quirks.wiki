@@ -683,6 +683,33 @@ Open Issues |
 
 <br>
 
-# Offline Behavior
+# Offline_Behaviour
 ## Use case 19: 
 ##### US 07.01.01 : As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
+
+&nbsp;
+
+Characteristics | Description
+------------ | -------------
+Name | Offline_Behaviour
+Participating Actors | Participant
+Goal | Participant wants to change habit data while offline and have it synchronize after gaining connectivity 
+Trigger	 | Participant tries to add, edit, or delete a habit while offline
+Precondition|  Participant makes changes to local data 
+Post Condition  | After gaining connectivity the changes are applied to remote data
+<br>
+
+Basic Flow| User Perspective
+------------ | -------------
+1|Participant makes changes to data while offline
+2|Data is updated locally
+3|After a network connection is established the local data is used to update the remote data
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+1|
+2|
+
+<br>
