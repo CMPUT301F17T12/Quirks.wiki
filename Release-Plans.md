@@ -29,10 +29,10 @@ Deliverables will include:
 | 10 | Edit_Habit_Event | 02.05.01 | As a participant, I want to edit the details of a habit event of mine. |
 | 11 | Delete_Habit_Event  | 02.06.01 | As a participant, I want to delete a habit event of mine. |
 | 12 | Is_Image_Under_Bytes  | 02.07.01 | As a system administrator, I want the storage for each photographic image to be under 65536 bytes. |
-| 13  | Habit_Profile  | 03.01.01 |   |
-| 14 | Filter_Habit_History  | 04.01.01  |   |
-|   |   | 04.02.01 |   |
-|   |   | 04.03.01  |   |
+| 13  | Habit_Profile  | 03.01.01 | As a participant, I want to be uniquely identifiable. |
+| 14 | Filter_Habit_History  | 04.01.01  | As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first). |
+|   |   | 04.02.01 | As a participant, I want to filter my habit history list to show only a particular type of habit. |
+|   |   | 04.03.01  | As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word. |
 
 &nbsp;
 ## Second Prototype (Project Part 5)
