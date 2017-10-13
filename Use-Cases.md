@@ -320,7 +320,7 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1|
+1|	
 
 
 <br>
@@ -437,12 +437,55 @@ Notes|
 Open Issues |
 
 <br>
+# Profile
+
+
+
+##  Use case 13: Habit_Profile
+###### US 03.01.01: As a participant, I want to be uniquely identifiable.
+&nbsp;
+
+Characteristics | Description 
+------------ | -------------
+Name| Habit_Profile
+Participating Actors | Participant, System_Admin
+Goal | Participant wants to be uniquely identifiable
+Trigger	 | When the Participant is signing up for Quarks application, the system will check if the username exists in the database 
+Precondition|  Participant knows the username he/she would like to be distinctively recognized as
+Post Condition  |On success the system will create a new user with the Participant's username
+
+<br>
+
+Basic Flow| User Perspective
+------------ | -------------
+1| Participant chooses "Sign Up" on the home screen
+2| System prompts Participant to a new window
+3| System will ask the Participant to input Username, Password, Re-Enter Password
+4| System saves the Particpant's login information and logs in the Particpant
+
+
+<br>
+
+Exceptions | What should happen
+------------ | -------------
+If the username exists in the database| Then the system should prompt the participant to enter a new username
+
+
+<br>
+
+Refined Use Case |Description
+------------ | -------------
+Includes|
+Extends|
+
+
+<br>
 
 # Habit History
 
 
 
-##  Use case 13: Filter_Habit_History 
+##  Use case 14: Filter_Habit_History 
 ###### US 04.01.01: As a participant, I want to view as a list my habit history, sorted in reverse chronological order (most recent coming first).
 ###### US 04.02.01: As a participant, I want to filter my habit history list to show only a particular type of habit.
 ###### US 04.03.01: As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
@@ -450,7 +493,7 @@ Open Issues |
 
 Characteristics | Description 
 ------------ | -------------
-Name: Filter_Habit_History 
+Name| Filter_Habit_History 
 Participating Actors | Participant
 Goal | Participant wants to filter the habit given type of information be it type of habit or comments that contains a given word
 Trigger	 | In the habit list the participant can select the filter option to only display those habits that follow those conditions  
@@ -484,7 +527,7 @@ Extends|
 <br>
 
 # Habit Following and Sharing
-##  Use case 14: Follow_Friend
+##  Use case 15: Follow_Friend
 ###### US 05.01.01: As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 &nbsp;
 
@@ -516,7 +559,7 @@ When the participant sends a request but system doesn't send it at all| The syst
 
 <br>
 
-##  Use case 15: Permission_for_Friend 
+##  Use case 16: Permission_for_Friend 
 ###### US 05.02.01: As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 &nbsp;
 
@@ -553,7 +596,7 @@ Extends|
 <br>
 
 # Geolocation and Maps
-##  Use case 16: Add_Location_To_Habit_Event
+##  Use case 17: Add_Location_To_Habit_Event
 ###### US 06.01.01: As a participant, I want to optionally attach my current location to a habit event.
 &nbsp;
 
@@ -588,7 +631,7 @@ Extends|
 
 <br>
 
-##  Use case 17: Filter_Habit_Event_Location
+##  Use case 18: Filter_Habit_Event_Location
 ###### US 06.02.01: As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list.
 ###### US 06.03.01: As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 &nbsp;
@@ -635,7 +678,7 @@ Open Issues |
 
 <br>
 
-##  Use case 18: Highlight_Events 
+##  Use case 19: Highlight_Events 
 ###### US 06.04.01: As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 &nbsp;
 
@@ -665,7 +708,7 @@ Extends|
 <br>
 
 # Offline_Behaviour
-## Use case 19: 
+## Use case 20: 
 ##### US 07.01.01 : As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
 
 &nbsp;
