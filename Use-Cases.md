@@ -699,7 +699,7 @@ Extends| Use Case 10: Edit_Habit_Event
 
 # "Wow" Factor
 ## Use Case 21: Trophy_Hunt 
-##### US 08.01.01 : As a participant, I want to log in to a habit event and have chance to receive a tradeable rare trophy
+##### US 08.01.01 : As a participant, I want to log a habit event and have chance to receive a tradable rare trophy
 
 &nbsp;
 
@@ -707,14 +707,14 @@ Characteristics | Description
 ------------ | -------------
 Name | Trophy_Hunt
 Participating Actors | Participant
-Goal | Participant logs in  a habit event in which there could be a random occurence of that user collecting a rare trophy in which they can trade with other users  
-Trigger	 | Logging in a habit event gives a random chance for the user to get a trophy to trade 
+Goal | Participant logs a habit event in which there could be a random occurence of that user collecting a rare trophy in which they can trade with other users  
+Trigger	 | Logs a habit event gives a random chance for the user to get a trophy to trade 
 Post Condition  | After logging the event the system will then add that trophy to that participants profile
 <br>
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|Participant logs in an event
+1|Participant logs a habit event
 2|Recieves notification that they just recieved a trophy
 3|After recieving the trophy they can see the all the trophys that they have collected 
 
