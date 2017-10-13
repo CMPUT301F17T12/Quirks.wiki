@@ -8,6 +8,7 @@ Deliverables will include:
 * Test Cases
 * Object Oriented Design Document
 * Reuse Statement
+
 &nbsp;
 
 ### User Stories to be implemented:
@@ -53,6 +54,7 @@ Deliverables will include:
 * Reuse Statement
 * Live Demo
 * Video Demo
+
 &nbsp;
 
 ### User Stories to be implemented:
