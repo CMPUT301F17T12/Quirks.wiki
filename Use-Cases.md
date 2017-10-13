@@ -68,18 +68,6 @@ No habit to view | If there is nothing in the list of habit entries then nothing
 
 <br>
 
-Refined Use Case |Description
------------- | -------------
-Qualities|
-Constraints|
-Includes|
-Extends|
-Related Artifacts|
-Notes|
-Open Issues |
-
-<br>
-
 ##  Use case 3: Edit_Habit
 ###### US 01.04.01: As a participant, I want to edit the details of a habit of mine.
 &nbsp;
@@ -108,18 +96,13 @@ Exceptions | What should happen
 ------------ | -------------
 If they removed the date/name/title| Then the system shouldn't be able to save without those requirements needed 
 
-
 <br>
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
+
 
 <br>
 
@@ -149,13 +132,8 @@ Basic Flow| User Perspective
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
-Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
+
 
 <br>
 
@@ -192,13 +170,8 @@ Participant has no habits for that day | The display will tell the user that the
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
@@ -234,13 +207,9 @@ The participant has no habits. | The display will tell the user that there are n
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
+
 
 <br>
 
@@ -280,13 +249,9 @@ Participant tries to publish a habit that hasn't been completed | Application te
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
+Constraints| Optional comment can be no more of 20 characters 
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
@@ -362,13 +327,8 @@ Exceptions | What should happen
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
-Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
+
 
 <br>
 
@@ -404,13 +364,8 @@ Exceptions | What should happen
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
@@ -440,8 +395,6 @@ Exceptions | What should happen
 ------------ | -------------
 1|
 2|
-3|
-4|
 
 <br>
 
@@ -574,20 +527,6 @@ Exceptions | What should happen
 ------------ | -------------
 1|
 2|
-3|
-4|
-
-<br>
-
-Refined Use Case |Description
------------- | -------------
-Qualities|
-Constraints|
-Includes|
-Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
@@ -622,13 +561,8 @@ If participant cancels the request and does nothing| The system should display e
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
@@ -663,13 +597,8 @@ If the current location cannot be found| The system informs the participant to t
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
@@ -754,6 +683,6 @@ Open Issues |
 
 <br>
 
-#Offline Behavior
+# Offline Behavior
 ## Use case 19: 
 ##### US 07.01.01 : As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity.
