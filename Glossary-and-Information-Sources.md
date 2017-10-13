@@ -48,7 +48,7 @@ _Type_ -  A particular group of Habits/Quirks that share similar characteristics
 <br></br>
 
 ## Open Source License
-[LICENSE](../../blob/master/LICENSE)
+[LICENSE](../blob/master/LICENSE)
 
 <br></br>
 
