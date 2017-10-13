@@ -1,6 +1,7 @@
 # Use cases:
+&nbsp;
 
-## Use case 1: Create_New_Ha bit
+## Use case 1: Create_New_Habit
 ###### US 01.01.01, US 01.02.01, and 01.06.01
 
 ###### As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
@@ -10,6 +11,7 @@
 
 Characteristics | Description
 ------------ | -------------
+Name | Create_New_Habit
 Participating Actors | Participant
 Goal | Participant creates a new type of habit giving it a title, reason and date to start, they can decide how often the habit should reoccur 
 Trigger	 | Participant chooses create new Habit option
