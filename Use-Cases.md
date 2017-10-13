@@ -42,6 +42,7 @@ Constraint| Title can be no longer than 20 characters
 Contraint| Reason can be no longer than 30 characters
 
 <br>
+
 ## Use Case 2: View_Habit
 ###### US 01.03.01: As a participant, I want to view a given habit and its details.
 &nbsp;
