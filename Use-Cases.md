@@ -597,11 +597,12 @@ Post Condition  |On success the system will then grab the habits of another part
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participants navigates to the social tab
+2|The participant can then select the add friend button
+3|Participant types in the user they would like to add
+4|System then checks if that user exist in their database 
+5|If user exist then the system sends a friend request to that user
+6|System then displays to the participant that a request has been sent 
 
 <br>
 
@@ -643,20 +644,15 @@ Post Condition  |On success the user will enable that other user to be able to v
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|
-2|
-3|
-4|
-5|
+1|Participant can select the social tab 
+2|Social tab then brings the participant to three tabs in which they can select the Request tab
+3|After selecting the check mark the system then adds that user to the friends tab of the participant 
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+If participant cancels the request and does nothing| The system should display error and ask the user to cancel the request again 
 
 <br>
 
