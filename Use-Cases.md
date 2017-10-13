@@ -87,24 +87,22 @@ Characteristics | Description
 Name | Edit_Habit
 Participating Actors | Participant
 Goal | Participant wants to edit their own Habits
-Trigger	 | Participant selects a Habit from the list in which prompts a new window showing the 	details of the habit and letting them edit it 
-Precondition| Participant knows which habit from their entry they would like to edit 
-Post Condition  | On success, display the habit with the details in which the user can edit thus either leaving the old habit the same or replacing the old entry with a new edited one 
-
+Trigger	 | Participant selects a Habit from the list which opens a window showing the details of the habit and letting them edit it 
+Precondition| Participant knows which of their habits they want to edit
+Post Condition  | The habit is saved with its new details or returned to its unedited state
 <br>
 
 Basic Flow| User Perspective
 ------------ | -------------
 1| Participant taps on any habit they would like to edit from the list of habits
-2| System then prompts them to a new window to edit that habit
-3| After changing the habit the participant can save the entry and replace the old one
-
+2| System opens a window where they can edit the habit
+3| Participant can save the entry or replace the old one
 
 <br>
 
 Exceptions | What should happen
 ------------ | -------------
-If they removed the date/name/title| Then the system shouldn't be able to save without those requirements needed 
+If they removed the date/name/title| The system shouldn't save without those required fields - prompt to fill in.
 
 <br>
 
@@ -125,18 +123,17 @@ Characteristics | Description
 Name | Delete_Habit
 Participating Actors | Participant
 Goal | Participant wants to delete a habit from their own list of habits
-Trigger	 | Participant selects a habit from the list of habits in which will then prompt a window that lets them delete it 
+Trigger	 | Participant selects a habit from the list of habits in which opens a window that lets them delete it 
 Precondition| Participant knows which habit they would like to delete from the list of habits 
-Post Condition  | On success, the habit is now deleted from the entries of habits 
+Post Condition  | The habit is deleted from the entries of habits 
 
 <br>
 
 Basic Flow| User Perspective
 ------------ | -------------
-1| Participant selects a habit from the many habits in the list 
-2| System then prompts to Edit Window
-3| Which will then have a delete option if selected
-4| System will now delete that entry from the list of habits
+1| Participant selects a habit from the habits list 
+2| System opens Edit Window with a delete option
+3| System will now delete that entry from the list of habits
 
 <br>
 
@@ -157,18 +154,18 @@ Characteristics | Description
 Name | My_Habits_Today 
 Participating Actors | Participant
 Goal | Participant wants to see what habits they have to do today 
-Trigger	 |Participant selects on their own profile in which displays a progress of their habits 
-Precondition|Participant knows that day it is for them to see what habits to do on this day 
+Trigger	 |Participant selects their own profile which displays their habits 
+Precondition|Participant wants to see their habits for the day 
 Post Condition  | System will then display a list of habits and the progress on each habit.
 
 <br>
 
 Basic Flow| User Perspective
 ------------ | -------------
-1| In the list of habits of said Participant 
-2| The participant can select the filter in the list to only display today
-3| System then filters out today's habits 
-4| System then displays only today's habits
+1| Participant navigates to their list of habits
+2| Participant chooses to filter the list by today's habits
+3| System filters habits to only show today's
+4| System displays only today's habits
 
 <br>
 
