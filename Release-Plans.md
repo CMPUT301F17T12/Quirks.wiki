@@ -36,6 +36,8 @@ Deliverables will include:
 
 &nbsp;
 
+&nbsp;
+
 ## Second Prototype (Project Part 5)
 
 The second prototype of Quirks will add user-to-user interaction and location tracking to the app. This will include features such as the ability to follow a user, get a user's habits, and attach a location to each habit.
