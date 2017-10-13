@@ -391,13 +391,6 @@ Basic Flow| User Perspective
 
 <br>
 
-Exceptions | What should happen
------------- | -------------
-1|
-2|
-
-<br>
-
 
 ##  Use case 12: Is_Image_Under_Bytes
 ###### US 02.07.01: As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
@@ -477,22 +470,16 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
-3|
-4|
+If there is no habits at all| Then the system should prompt the participant to enter a new habit 
+when in offline mode with no connection| then the system should still be able to filter using the local habit entries 
 
 <br>
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
+
 
 <br>
 
@@ -525,8 +512,7 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-1|
-2|
+When the participant sends a request but system doesn't send it at all| The system should notify the participant when a request is sent at least to notify the student that system has sent it 
 
 <br>
 
@@ -673,13 +659,8 @@ Basic Flow| User Perspective
 
 Refined Use Case |Description
 ------------ | -------------
-Qualities|
-Constraints|
 Includes|
 Extends|
-Related Artifacts|
-Notes|
-Open Issues |
 
 <br>
 
