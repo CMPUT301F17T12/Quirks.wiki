@@ -7,7 +7,7 @@
 ##### As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 
 
-Use Case Name | CreateNewHabit
+Use Case Name | Create_New_Habit
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant creates a new type of habit giving it a title, reason and date to start, they can decide how often the habit should reoccur 
@@ -137,7 +137,7 @@ Open Issues |
 ###### US 01.05.01
 ###### As a participant, I want to delete a habit of mine
 
-Use Case Name | Delete_habit 
+Use Case Name | Delete_Habit 
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to delete a habit from their own list of habits
@@ -180,7 +180,7 @@ Open Issues |
 ###### As a participant, I want to see what habits I need to do today.
 
 
-Use Case Name | MyHabitsToday 
+Use Case Name | My_Habits_Today 
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to see what habits they have to do today 
@@ -222,7 +222,7 @@ Open Issues |
 ###### US 01.08.01
 ###### As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 
-Use Case Name | AllMyHabits 
+Use Case Name | All_My_Habits 
 ------------ | -------------
 Participating Actors | Participant
 Goal |Participant wants to see all of their habits that they currently have and see the progress of each habit 
@@ -262,7 +262,7 @@ Open Issues |
 ###### US 02.01.01
 ###### As a participant, I want to add a habit event to my habit history when I have done a habit as planned.
 
-Use Case Name | PostHabitevent 
+Use Case Name | Post_Habit_Event 
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to post which habits they have accomplished in which will be posted on their news feed 
@@ -306,7 +306,7 @@ Open Issues |
 ###### US 02.03.01
 ###### As a participant, I want a habit event to have an optional photograph to record what happened.
 
-Use Case Name | AddPhotoHabitevent 
+Use Case Name | Add_Photo_Habit_Event 
 ------------ | -------------
 Participating Actors | Participant
 Goal | When the participant is creating a new habit event they can add a optional photo along with that habit event that they created 
@@ -391,7 +391,7 @@ Open Issues |
 ###### US 02.05.01
 ###### As a participant, I want to edit the details of a habit event of mine.
 
-Use Case Name | EditHabitEvent  
+Use Case Name | Edit_Habit_Event  
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant selects a given habit event and edits the details of it
@@ -432,7 +432,7 @@ Open Issues |
 ###### US 02.06.01
 ###### As a participant, I want to delete a habit event of mine.
 
-Use Case Name | DeleteHabitEvent  
+Use Case Name | Delete_Habit_Event  
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to select any of the habit events that they posted and delete them from their entries 
@@ -474,7 +474,7 @@ Open Issues |
 ###### US 02.07.01
 ###### As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
 
-Use Case Name | IsImageUnderBytes  
+Use Case Name | Is_Image_Under_Bytes  
 ------------ | -------------
 Participating Actors | System Admin
 Goal | Check if any image that was added to the habit event is under 65536 byte
@@ -527,7 +527,7 @@ Open Issues |
 ######	As a participant, I want to filter my habit history list to show only habit events whose comment text contains a given word.
 
 
-Use Case Name | FilterHabitHistory   
+Use Case Name | Filter_Habit_History   
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to filter the habit given type of information be it type of habit or comments that contains a given word
@@ -574,7 +574,7 @@ Open Issues |
 ###### As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event.
 
 
-Use Case Name | FollowFriend   
+Use Case Name | Follow_Friend   
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to be able to follow another user on their habits and see its most recent events 
@@ -619,7 +619,7 @@ Open Issues |
 ###### US 05.02.01
 ###### As a participant, I want to grant another participant permission to follow the statuses of all my habits, and follow for each of my habits, its most recent event.
 
-Use Case Name | PemisionforFriend   
+Use Case Name | Permission_for_Friend   
 ------------ | -------------
 Participating Actors | Participant
 Goal | Let other participants look at my habit entries and let them see the progress of each habit entry 
@@ -666,7 +666,7 @@ Open Issues |
 ###### As a participant, I want to optionally attach my current location to a habit event.
 
 
-Use Case Name | addLocationtoHabitEvent   
+Use Case Name | Add_Location_To_Habit_Event   
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant will be asked if they would like to attach their current location to that habit event 
@@ -713,7 +713,7 @@ Open Issues |
 ###### As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following.
 
 
-Use Case Name | filterHabitEventLocation   
+Use Case Name | Filter_Habit_Event_Location   
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to filter out the habit events that have a map attached along with their habit event in which will display a list of habit events from their own habit events and their friends habit events that have a map attached 
@@ -758,7 +758,7 @@ Open Issues |
 ###### US 06.04.01
 ###### As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location.
 
-Use Case Name | Highlight_events   
+Use Case Name | Highlight_Events   
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant can highlight their own events or their friends events that are within a certain radius of their location
