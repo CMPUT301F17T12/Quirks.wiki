@@ -1,13 +1,14 @@
 # Use cases:
 
-## Use case 1
-###### US 01.01.01 and US 01.02.01
+## Use case 1: Create_New_Ha bit
+###### US 01.01.01, US 01.02.01, and 01.06.01
 
 ###### As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
-##### As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
+###### As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
+###### As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
 
 
-Use Case Name | Create_New_Habit
+Characteristics | Description
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant creates a new type of habit giving it a title, reason and date to start, they can decide how often the habit should reoccur 
@@ -47,11 +48,11 @@ Open Issues |
 
 <br>
 
-##  Use case 2
+##  Use case 2: View_Habit
 ###### US 01.03.01
 ###### As a participant, I want to view a given habit and its details.
 
-Use Case Name | View_Habit
+Characteristics | Description
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant views the details of their own Habits
@@ -90,12 +91,12 @@ Open Issues |
 
 <br>
 
-##  Use case 3
+##  Use case 3: Edit_Habit
 ###### US 01.04.01
 ###### As a participant, I want to edit the details of a habit of mine.
 
 
-Use Case Name | Edit_Habit
+Characteristics | Description
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to edit their own Habits
@@ -133,11 +134,11 @@ Open Issues |
 
 <br>
 
-##  Use case 4
+##  Use case 4: Delete_Habit
 ###### US 01.05.01
 ###### As a participant, I want to delete a habit of mine
 
-Use Case Name | Delete_Habit 
+Characteristics | Description
 ------------ | -------------
 Participating Actors | Participant
 Goal | Participant wants to delete a habit from their own list of habits
