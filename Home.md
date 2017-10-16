@@ -14,4 +14,5 @@ Quirks is a project for CMPUT 301 Fall 2017. Quirks assists the user in forming 
 
 [Glossary: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Glossary-and-Information-Sources) A list of special terminology used within the application. 
 
+[Git Workflow: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Git-Workflow) A guide for using git and workflow for the project members to refer to when working on a feature
 
