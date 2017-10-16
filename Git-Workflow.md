@@ -7,8 +7,8 @@ You do this directly within GitHub, click the 'Fork' button near the top right.
 These are the defaults that are recommended: 
 
 > git config branch.autosetupmerge true
-> git config --global user.name "John Doe"
-> git config --global user.email johndoe@example.com
+ git config --global user.name "John Doe"
+ git config --global user.email johndoe@example.com
 
 ### Clone the repo
 
@@ -26,7 +26,7 @@ git remote add upstream https://github.com/CMPUT301F17T12/Quirks.git
 Now you have two configured remotes:
 
 > origin: This is your repository, you can push and pull changes here.
-> upstream: This is the main Quirks repository and you should only pull changes.
+ upstream: This is the main Quirks repository and you should only pull changes.
 
 ### Workflow guide
 
@@ -35,9 +35,9 @@ As you become more familiar you may find a better workflow that fits your needs,
 Before you start work on a new branch / feature. Make sure you are up to date.
 To update your local master:
 > cd [path to the project]
-> git checkout master
-> git pull upstream master
-> git push origin master
+ git checkout master
+ git pull upstream master
+ git push origin master
 
 Now, create a new branch to do you work on. It's important that you do this as you are then able to work on more than one feature at a time and submit them as pull requests individually. If you did all your work in the master branch then it gets a bit messy!
 
@@ -48,13 +48,13 @@ You need to give your branch a name. If an issue is open (or closed on GitHub) t
 Now, code away. Make the changes you need, test, change and test again :) When you are ready to submit the updates as a pull request then commit away.
 
 > git add path/to/new/files/or/folders
-> git commit -a -m 'Added feature to do X, Y and Z'
-> git push origin habit-list-ui
+ git commit -a -m 'Added feature to do X, Y and Z'
+ git push origin habit-list-ui
 
 If you need to rebase against master then you can do this with:
 
 > git pull upstream master
-> git push origin habit-list-ui
+ git push origin habit-list-ui
 
 If after do this you get some merge conflicts then you need to resolve these before carrying on.
 
