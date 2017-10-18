@@ -2,49 +2,49 @@
 The images that follow are our initial mock-ups for the user interface. Note that there may be multiple changes to the UI throughout the project.
 
 ### Login Page
-[[images/mockup/login.png|alt=login]]
+![login](images/mockup/login.png)
 
 ### News Feed
-[[images/mockup/newsfeed.png|alt=newsfeed]]
+![newsfeed](images/mockup/newsfeed.png)
 
 ### Habits (Quirks) List
-[[images/mockup/myquirks.png|alt=myquirks]]
+![myquirks](images/mockup/myquirks.png)
 
 ### New Quirk
-[[images/mockup/newquirk.png|alt=newquirk]]
+![newquirk](images/mockup/newquirk.png)
 
 ### Edit Quirk
-[[images/mockup/editquirk.png|alt=editquirk]]
+![editquirk](images/mockup/editquirk.png)
 
 ### Events list per Quirk
-[[images/mockup/eventlist.png|alt=eventlist]]
+![eventlist](images/mockup/eventlist.png)
 
 ### New Event
-[[images/mockup/newevent.png|alt=newevent]]
+![newevent](images/mockup/newevent.png)
 
 ### Edit Event
-[[images/mockup/editevent.png|alt=editevent]]
+![editevent](images/mockup/editevent.png)
 
 ### Friendslist
-[[images/mockup/friendslist.png|alt=friendslist]]
+![friendslist](images/mockup/friendslist.png)
 
 ### Friend Requests
-[[images/mockup/requests.png|alt=requests]]
+![requests](images/mockup/requests.png)
 
 ### Friend's event feed
-[[images/mockup/friendsfeed.png|alt=friendsfeed]]
+![friendsfeed](images/mockup/friendsfeed.png)
 
 ### Geomaps
-[[images/mockup/geomap.png|alt=geomap]]
+![geomap](images/mockup/geomap.png)
 
 ### Drops
-[[images/mockup/drops.png|alt=drops]]
+![drops](images/mockup/drops.png)
 
 ## Storyboard
 The images that follow is an example of how a user may use the app. Note that this storyboard was created in the first iteration of the UI. There may be some changes throughout the project.
 
 [Storyboard](images/storyboard.png)
-[[images/storyboard.png|alt=storyboard]]
+![storyboard](images/storyboard.png)
 
 ## List of Changes that need to be made
 * User should be able to edit the starting date of a habit (but there should be a constraint depending on the logged events)
