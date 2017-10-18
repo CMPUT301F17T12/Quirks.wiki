@@ -2,7 +2,7 @@
 The images that follow are our initial mock-ups for the user interface. Note that there may be multiple changes to the UI throughout the project.
 
 ### Login Page
-[[wiki/images/mockup/login.png|alt=login]]
+[[images/mockup/login.png|alt=login]]
 
 ### News Feed
 [[images/mockup/newsfeed.png|alt=newsfeed]]
