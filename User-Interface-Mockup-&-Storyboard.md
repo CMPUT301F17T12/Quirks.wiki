@@ -51,3 +51,5 @@ The images that follow is an example of how a user may use the app. Note that th
 * Maybe use popups for new habits and new events instead of a new window (activity)
 * Trade drops
 * New filter
+* Filter list maybe?
+* Login screen -> no authentication required
