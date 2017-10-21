@@ -53,3 +53,4 @@ The images that follow is an example of how a user may use the app. Note that th
 * New filter
 * Filter list maybe?
 * Login screen -> no authentication required
+* Goal (int value) for each habit
