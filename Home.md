@@ -12,6 +12,8 @@ Quirks is a project for CMPUT 301 Fall 2017. Quirks assists the user in forming 
 
 [Release Plan: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Release-Plans) The main release plan for the application. This page describes the functionality that will be included in each prototypes release. 
 
+[UML Diagram: ](https://github.com/CMPUT301F17T12/Quirks/wiki/UML-Diagrams) Our object-oriented design of the models and activities for this application.
+
 [Glossary: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Glossary-and-Information-Sources) A list of special terminology used within the application. 
 
 [Git Workflow: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Git-Workflow) A guide for using git and workflow for the project members to refer to when working on a feature
