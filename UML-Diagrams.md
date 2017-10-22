@@ -7,4 +7,4 @@ The images that follow are UML diagrams representing our initial design of the a
 &nbsp;
 
 ### Habits
-![](images/UML/habits_UML.png)
+![](images/UML/quirk_UML.png)
