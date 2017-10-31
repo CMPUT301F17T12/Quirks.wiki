@@ -1,7 +1,7 @@
 # Use Cases:
 &nbsp;
 
-## Use Case 1: Create_New_Habit
+## Use Case 1: Create_New_Quirk
 ###### US 01.01.01: As a participant, I want to add a new type of habit, giving it a brief title, reason, and date to start.
 ###### US 01.02.01: As a participant, I want a habit to have a plan for what days of the week it should regularly occur.
 ###### US 01.06.01: As a participant, I want a habit title to be no more than 20 characters and habit reason to be no more than 30 characters.
@@ -9,7 +9,7 @@
 
 Characteristics | Description
 ------------ | -------------
-Name | Create_New_Habit
+Name | Create_New_Quirk
 Participating Actors | Participant
 Goal | Participant creates a new type of habit giving it a title, reason and date to start, they can decide how often the habit should reoccur 
 Trigger	 | Participant chooses create new Habit option
@@ -43,13 +43,13 @@ Contraint| Reason can be no longer than 30 characters
 
 <br>
 
-## Use Case 2: View_Habit
+## Use Case 2: Quirk
 ###### US 01.03.01: As a participant, I want to view a given habit and its details.
 &nbsp;
 
 Characteristics | Description
 ------------ | -------------
-Name | View_Habit
+Name | View_Quirk
 Participating Actors | Participant
 Goal | Participant views the details of their own Habits
 Trigger	 | Participant selects a habit from the list of habit entries
@@ -74,17 +74,17 @@ No habit to view | If there is nothing in the list of habit entries then nothing
 
 Refined Use Case |Description
 ------------ | -------------
-Includes|Use Case 6: All_My_Habits
+Includes|Use Case 6: All_My_Quirk
 
 <br>
 
-##  Use case 3: Edit_Habit
+##  Use case 3: Edit_Quirk
 ###### US 01.04.01: As a participant, I want to edit the details of a habit of mine.
 &nbsp;
 
 Characteristics | Description
 ------------ | -------------
-Name | Edit_Habit
+Name | Edit_Quirk
 Participating Actors | Participant
 Goal | Participant wants to edit their own Habits
 Trigger	 | Participant selects a Habit from the list which opens a window showing the details of the habit and letting them edit it 
@@ -108,19 +108,19 @@ If they removed the date/name/title| The system shouldn't save without those req
 
 Refined Use Case |Description
 ------------ | -------------
-Includes|Use case 6: All_My_Habits
-Extends|Use Case 2 : View_Habit
+Includes|Use case 6: All_My_Quirks
+Extends|Use Case 2 : View_Quirk
 
 
 <br>
 
-##  Use Case 4: Delete_Habit
+##  Use Case 4: Delete_Quirk
 ###### US 01.05.01: As a participant, I want to delete a habit of mine
 &nbsp;
 
 Characteristics | Description
 ------------ | -------------
-Name | Delete_Habit
+Name | Delete_Quirk
 Participating Actors | Participant
 Goal | Participant wants to delete a habit from their own list of habits
 Trigger	 | Participant selects a habit from the list of habits in which opens a window that lets them delete it 
@@ -139,19 +139,19 @@ Basic Flow| User Perspective
 
 Refined Use Case |Description
 ------------ | -------------
-Includes| Use case 6: All_My_Habits
-Extends| Use Case 2: View_Habit
+Includes| Use case 6: All_My_Quirk
+Extends| Use Case 2: View_Quirk
 
 
 <br>
 
-##  Use Case 5: My_Habits_Today 
+##  Use Case 5: My_Quirks_Today 
 ###### US 01.07.01: As a participant, I want to see what habits I need to do today.
 &nbsp;
 
 Characteristics | Description
 ------------ | -------------
-Name | My_Habits_Today 
+Name | My_Quirks_Today 
 Participating Actors | Participant
 Goal | Participant wants to see what habits they have to do today 
 Trigger	 |Participant selects their own profile which displays their habits 
@@ -178,18 +178,18 @@ Participant has no habits for that day | The display will tell the user that the
 
 Refined Use Case |Description
 ------------ | -------------
-Extends|Use case 6: All_My_Habits
+Extends|Use case 6: All_My_Quirks
 
 
 <br>
 
-##  Use Case 6: All_My_Habits
+##  Use Case 6: All_My_Quirks
 ###### US 01.08.01: As a participant, I want for each habit type, a visual and statistical habit status indicator to show how closely I am following its plan.
 &nbsp;
 
 Characteristics | Description  
 ------------ | -------------
-Name | All_My_Habits
+Name | All_My_Quirks
 Participating Actors | Participant
 Goal |Participant wants to see all of their habits that they currently have and see the progress of each habit 
 Trigger	 |Participant selects to see all of their habits in the option bar  
@@ -251,7 +251,7 @@ Participant tries to publish a habit that hasn't been completed | Application te
 Refined Use Case |Description
 ------------ | -------------
 Constraints| Optional comment can be no more of 20 characters 
-Includes|Use Case 6: All_My_Habits
+Includes|Use Case 6: All_My_Quirks
 Extends|Use Case 9: View_Habit_Event
 
 <br>
@@ -475,7 +475,7 @@ when in offline mode with no connection| then the system should still be able to
 
 Refined Use Case |Description
 ------------ | -------------
-Extends|Use Case 6: All_My_Habits
+Extends|Use Case 6: All_My_Quirks
 
 
 <br>
