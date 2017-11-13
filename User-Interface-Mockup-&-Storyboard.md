@@ -5,6 +5,7 @@ The images that follow are our initial mock-ups for the user interface. Note tha
 ![login](images/mockup/login.png)
 
 ### News Feed
+![newsfeed](images/mockup/newsfeed.png)
 
 ### Habits (Quirks) List
 ![myquirks](images/mockup/myquirks.png)
