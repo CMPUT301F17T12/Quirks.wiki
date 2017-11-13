@@ -4,12 +4,10 @@
 ## Specific Code Bits
 ### LonelyTwitter:
 * Referenced to code bits from the lonelyTwitter repository
-
 * https://github.com/joshua2ua/lonelyTwitter
 
 ### Bottom Navigation Bar
 * Implementation of Bottom Navigation Bar
-
 * https://blog.fossasia.org/using-activities-with-bottom-navigation-view-in-phimpme-android/
 * https://stackoverflow.com/questions/40972293/remove-animation-shifting-mode-from-bottomnavigationview-android
 
