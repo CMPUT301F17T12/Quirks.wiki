@@ -18,3 +18,4 @@ Quirks is a project for CMPUT 301 Fall 2017. Quirks assists the user in forming 
 
 [Git Workflow: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Git-Workflow) A guide for using git and workflow for the project members to refer to when working on a feature
 
+[Reuse Statements: ](https://github.com/CMPUT301F17T12/Quirks/wiki/Reuse-Statements) A list of reuse statements used for the project
