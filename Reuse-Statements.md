@@ -15,6 +15,9 @@
 * Implementing a customer array adapter for ListViews
 * https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView
 
+### Java Activities
+* Android official documentation for Activities
+* https://developer.android.com/reference/android/app/Activity.html
 
 ## Libraries
 
@@ -34,12 +37,12 @@
 * https://github.com/RobotiumTech/robotium
 * License: http://www.apache.org/licenses/LICENSE-2.0
 
+## Others
+
 ### JavaDocs Styleguide
 * Oracle JavaDoc Styleguide
 * http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#styleguide
 
-
-## Others
 ### Material Icons
 * Material system icons for various buttons
 * https://material.io/icons/
