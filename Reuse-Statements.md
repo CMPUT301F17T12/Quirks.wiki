@@ -18,6 +18,7 @@
 ### Java Activities
 * Android official documentation for Activities
 * https://developer.android.com/reference/android/app/Activity.html
+* https://stackoverflow.com/questions/13408419/how-do-i-tell-if-intent-extras-exist-in-android
 
 ## Libraries
 
