@@ -11,9 +11,9 @@ Characteristics | Description
 ------------ | -------------
 Name | Create_New_Quirk
 Participating Actors | Participant
-Goal | Participant creates a new type of habit giving it a title, reason and date to start, they can decide how often the habit should reoccur 
+Goal | Participant creates a new type of habit giving it a title, reason and date to start and goal, they can decide how often the habit should reoccur 
 Trigger	 | Participant chooses create new Habit option
-Precondition| Participant knows that type of habits and the title and reason and the date they can decide if they want it be reoccurring or not 
+Precondition| Participant knows that type of habits and the title and reason and the date and goal they can decide if they want it be reoccurring or not 
 Post Condition  | On success, create a new habit entry in which will be on our list of habits if its reoccurring then the system will display that habit on those reoccurring days 
 
 <br>
@@ -21,7 +21,7 @@ Post Condition  | On success, create a new habit entry in which will be on our l
 Basic Flow| User Perspective
 ------------ | -------------
 1 | System prompts participant to a new window
-2 | System will ask participant to input Type,Title,Date,Reason
+2 | System will ask participant to input Type,Title,Date,Reason,Goal
 3 | System will also have option for how often it should re occur
 4 | System saves the habit and add it into the  participant habit entries
 
@@ -32,7 +32,7 @@ Exceptions | What Should Happen
 If there is no habit type| System will remind user to decide a type
 If there is no title| System will not save unless this is inputted so it will remind the participant to put a title
 If there is no date| System will remind user to decide a date 
-
+If there is no Goal| System will not save unless his is inputted
 
 <br>
 
@@ -102,7 +102,7 @@ Basic Flow| User Perspective
 
 Exceptions | What should happen
 ------------ | -------------
-If they removed the date/name/title| The system shouldn't save without those required fields - prompt to fill in.
+If they removed the date/name/title/goal| The system shouldn't save without those required fields - prompt to fill in.
 
 <br>
 
@@ -232,8 +232,8 @@ Post Condition  | System will then take the entry of that habit that is successf
 
 Basic Flow| User Perspective
 ------------ | -------------
-1|Participant can select a habit from their list of entries
-2|After selecting a habit they can post it as a habit event
+1|Participant can select new event button in which prompts user to select a quirk from their list of entries
+2|After selecting a Quirk they can post it as a habit event
 3|System grabs that habit and makes it a habit event
 4|System then post that habit onto the news feed
 
@@ -266,7 +266,7 @@ Characteristics | Description
 Name | Add_Photo_Habit_Event 
 Participating Actors | Participant
 Goal | When the participant is creating a new habit event they can add a optional photo along with that habit event that they created 
-Trigger	 |When the participant is creating a new habit event they can select if they would like to add a photo or not 
+Trigger	 |When the 	participant is creating a new habit event they can select if they would like to add a photo or not 
 Precondition|The participant knows what photo they would like to add and if they want to add a photo or not
 Post Condition  | On success the habit event will now have the photo attached to it 
 
@@ -421,9 +421,9 @@ Post Condition  |On success the system will create a new user with the Participa
 
 Basic Flow| User Perspective
 ------------ | -------------
-1| Participant chooses "Sign Up" on the home screen
-2| System prompts Participant to a new window
-3| System will ask the Participant to input Username, Password, Re-Enter Password
+1| Participant once opening the app will be asked for a login 
+2| Particpant inputs a distinct login name 
+3| System then puts that Particpant associated with that login name
 4| System saves the Particpant's login information and logs in the Particpant
 
 
