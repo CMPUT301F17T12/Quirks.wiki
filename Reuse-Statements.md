@@ -13,6 +13,10 @@
 * https://blog.fossasia.org/using-activities-with-bottom-navigation-view-in-phimpme-android/
 * https://stackoverflow.com/questions/40972293/remove-animation-shifting-mode-from-bottomnavigationview-android
 
+### Custom ArrayAdapter for ListView
+* Implementing a customer array adapter for ListViews
+* https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView
+
 
 ## Libraries
 
@@ -31,6 +35,10 @@
 * Automated Intent testing for Android UI
 * https://github.com/RobotiumTech/robotium
 * License: http://www.apache.org/licenses/LICENSE-2.0
+
+### JavaDocs Styleguide
+* Oracle JavaDoc Styleguide
+* http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#styleguide
 
 
 ## Others
