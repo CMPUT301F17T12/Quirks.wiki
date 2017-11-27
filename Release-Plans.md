@@ -67,5 +67,5 @@ Deliverables will include:
 | 18 | Filter_Habit_Event_Location | 06.02.01 | As a participant, I want to see a map of the habit events (that have locations) from my filtered habit history list. |
 |   |   | 06.03.01 | As a participant, I want to see a map of the recent habit events (that have locations) from participants I am following. |
 | 19 | Highlight_Events | 06.04.01 | As a participant, I want to highlight habit events of mine or by participants I am following that are within 5 km of my current location. |
-| 20 | Offline_Behaviour | 07.01.01 | As a participant, I want to ask another participant to follow the statuses of all their habits, and follow for each of their habits, its most recent event. |
+| 20 | Offline_Behaviour | 07.01.01 | As a participant, I want to add, edit, or delete a habit event while offline, and have any of these changes synchronized once I get connectivity. |
 | 21 | Trophy_Hunt | 08.01.01 | As a participant, I want to log a habit event and have chance to receive a tradable rare trophy. |
