@@ -20,6 +20,10 @@
 * https://developer.android.com/reference/android/app/Activity.html
 * https://stackoverflow.com/questions/13408419/how-do-i-tell-if-intent-extras-exist-in-android
 
+### Android Popup Windows
+* Implementing a popup window for Android
+* http://awsrh.blogspot.ca/2017/10/custom-pop-up-window-with-android-studio.html
+
 ## Libraries
 
 
