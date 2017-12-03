@@ -55,6 +55,12 @@ _Type_ -  A particular group of Habits/Quirks that share similar characteristics
 ## Useful Links
 [University of Alberta Code of Student Behaviour](http://www.governance.ualberta.ca/CodesofConductandResidenceCommunityStandards/CodeofStudentBehaviour.aspx)
 <br>[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)</br>
+<br> Helpful Espresso Intent testing links</br>
+<br>https://stackoverflow.com/questions/22965839/espresso-click-by-text-in-list-view</br>
+<br>https://stackoverflow.com/questions/23730533/espresso-how-to-click-one-of-image-in-listview </br>
+<br>https://stackoverflow.com/questions/34951848/click-on-last-item-in-adapterview-in-espresso </br>
+<br>https://developer.android.com/training/testing/espresso/intents.html</br>
+
 
 <br></br>
 
