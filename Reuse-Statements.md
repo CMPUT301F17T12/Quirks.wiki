@@ -67,4 +67,4 @@
 
 ### Intent Test Cases
 * Mark on Google Maps API
-* https://stackoverflow.com/questions/43939357/android-how-to-test-google-map
+* https://stackoverflow.com/questions/29924564/using-espresso-to-unit-test-google-maps
