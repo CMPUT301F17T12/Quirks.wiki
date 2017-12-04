@@ -70,3 +70,5 @@
 * https://stackoverflow.com/questions/29924564/using-espresso-to-unit-test-google-maps
 * Spinner test to get correct selection
 * https://stackoverflow.com/questions/31420839/android-espresso-check-selected-spinner-text
+* Test Toast messages
+* https://stackoverflow.com/questions/28390574/checking-toast-message-in-android-espresso
