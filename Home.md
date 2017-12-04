@@ -1,7 +1,5 @@
 # Welcome to the Quirks wiki page!
 
-![Foo1](images/VidThumbnail.png)(https://www.youtube.com/watch?v=SUq8IyazvMY&feature=youtu.be)
-
 [![Foo2](images/VidThumbnail.png)](https://www.youtube.com/watch?v=SUq8IyazvMY&feature=youtu.be)
 
 ### What is Quirks?
