@@ -24,6 +24,10 @@
 * Implementing a popup window for Android
 * http://awsrh.blogspot.ca/2017/10/custom-pop-up-window-with-android-studio.html
 
+### Elastic Search Queries
+* How to write various queries in Elastic Search
+* https://www.elastic.co/guide/index.html
+
 ## Libraries
 
 
@@ -41,6 +45,11 @@
 * Automated Intent testing for Android UI
 * https://github.com/RobotiumTech/robotium
 * License: http://www.apache.org/licenses/LICENSE-2.0
+
+### Google Maps API
+* Android map API to track locations
+* https://developers.google.com/maps/documentation/android-api/
+* License: https://developers.google.com/terms/site-terms
 
 ## Others
 
