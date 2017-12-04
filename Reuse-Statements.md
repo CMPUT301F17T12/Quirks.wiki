@@ -40,6 +40,9 @@
 * Framework for writing unit tests
 * http://junit.org/junit4/
 * License: http://junit.org/junit4/license.html
+### Espresso
+* Framework for writing intent tests
+* https://developer.android.com/training/testing/espresso/index.html
 
 ### Robotium
 * Automated Intent testing for Android UI
@@ -61,3 +64,7 @@
 * Material system icons for various buttons
 * https://material.io/icons/
 * License: https://www.google.com/intl/en/policies/terms/
+
+### Intent Test Cases
+* Mark on Google Maps API
+* https://stackoverflow.com/questions/43939357/android-how-to-test-google-map
